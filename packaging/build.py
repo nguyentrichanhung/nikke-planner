@@ -64,7 +64,7 @@ def smoke(exe):
                     assert json.loads(get(base + "/api/pvp"))["roster"]
                 else:
                     assert Path(env["PLANNER_DB"]).exists()
-                    for _ in range(45):  # nguồn ngoài có thể chặn máy dựng, nên chỉ in ra chứ không coi là hỏng
+                    for _ in range(150):  # mạng chậm thì lần đầu mất vài phút; nguồn ngoài có thể chặn máy dựng, nên chỉ in ra chứ không coi là hỏng
                         state = json.loads(get(base + "/api/state"))
                         if state.get("news"):
                             break

@@ -43,7 +43,7 @@ function render() {
   const s = state, a = s.account;
   $("empty").hidden = !!a;
   $("full").hidden = !a;
-  const first = s.fetched_at ? [] : ["Server đang đọc lịch event và thông báo lần đầu, mất khoảng một phút. Dự đoán chưa tính event."];
+  const first = s.fetched_at ? [] : ["Server đang đọc lịch event và thông báo lần đầu, có thể mất vài phút. Dự đoán chưa tính event."];
   if (first.length) setTimeout(load, 10000);
   const notices = [...first, ...s.warnings, ...s.errors.map((e) => `Chưa cập nhật được nguồn công khai, đang dùng dữ liệu cũ. ${e}`)];
   $("notices").replaceChildren(...notices.map((t) => el("p", { textContent: t })));
