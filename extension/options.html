@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Cài đặt NIKKE Planner</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 "Segoe UI", system-ui, sans-serif; max-width: 34rem; margin: 40px auto; padding: 0 20px; }
+  h1 { font-size: 1.375rem; }
+  label { display: block; font-weight: 600; margin-top: 20px; }
+  small { display: block; opacity: .75; }
+  input { font: inherit; width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+  button { font: inherit; padding: 8px 20px; margin-top: 24px; }
+</style>
+</head>
+<body>
+<h1>Cài đặt NIKKE Planner</h1>
+<form id="form">
+  <label for="link">Link ShiftyPad của bạn</label>
+  <input id="link" required placeholder="https://www.blablalink.com/shiftyspad?uid=…">
+  <label for="server">Địa chỉ web NIKKE Planner</label>
+  <input id="server" required value="http://127.0.0.1:8720">
+  <small>Giữ nguyên nếu bạn không đổi cổng.</small>
+  <button>Lưu và đọc tài khoản</button>
+  <p id="message" role="status"></p>
+</form>
+<script src="collect.js"></script>
+<script src="options.js"></script>
+</body>
+</html>

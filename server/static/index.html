@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>NIKKE Planner</title>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;family=Mona+Sans:wght@500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="cards.js" defer></script>
+<script src="app.js" defer></script>
+<script src="events.js" defer></script>
+<script src="dps.js" defer></script>
+<script src="union.js" defer></script>
+<script src="pvp.js" defer></script>
+<script src="raid.js" defer></script>
+<script src="sim.js" defer></script>
+<script src="arena.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header>
+  <p class="brand">NIKKE Planner</p>
+  <nav class="wide" aria-label="Các mục">
+    <a href="#phat-trien">Phát triển</a><a href="#event">Event</a><a href="#union">Union raid</a><a href="#mo-phong">Mô phỏng</a><a href="#pvp">PVP</a>
+  </nav>
+  <div class="update">
+    <p id="status" role="status"></p>
+    <button id="collect" class="main" disabled>Cập nhật</button>
+    <details id="menu"><summary aria-label="Các mục"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v2H4zM4 15h16v2H4z" fill="currentColor"/></svg></summary>
+      <nav aria-label="Các mục"><a href="#phat-trien">Phát triển</a><a href="#event">Event</a><a href="#union">Union raid</a><a href="#mo-phong">Mô phỏng</a><a href="#pvp">PVP</a></nav>
+    </details>
+  </div>
+</header>
+<main>
+<div id="notices" role="alert"></div>
+
+<div id="view-phat-trien">
+  <section id="empty" class="box" hidden>
+    <h1>Chưa có dữ liệu tài khoản</h1>
+    <ol>
+      <li>Đăng nhập <a href="https://www.blablalink.com/shiftyspad" target="_blank" rel="noopener">blablalink</a> trong Chrome này và mở ShiftyPad của bạn.</li>
+      <li><a href="extension.zip" download>Tải tiện ích</a> rồi giải nén.</li>
+      <li>Mở <code>chrome://extensions</code>, bật chế độ dành cho nhà phát triển, bấm "Tải tiện ích đã giải nén" và chọn thư mục <code>nikke-planner</code> vừa giải nén.</li>
+      <li>Trong trang cài đặt tự mở, dán link ShiftyPad của bạn, rồi bấm "Lưu và đọc tài khoản".</li>
+    </ol>
+  </section>
+
+  <div id="full" hidden>
+    <div class="hero">
+      <div><h1 id="headline"></h1><p id="subline"></p></div>
+      <form id="goal-form"><label>Mục tiêu sync<input id="goal" class="field" type="number" min="1" max="1400" required inputmode="numeric"></label></form>
+    </div>
+    <div id="scenarios" role="group" aria-label="Nguồn tài nguyên tính vào dự đoán"></div>
+    <section class="box" aria-label="Sync theo thời gian">
+      <div id="chart"></div>
+      <details class="more"><summary>Xem số từng tháng</summary><div class="scroll"><table id="months" class="plain"></table></div></details>
+    </section>
+    <div class="row">
+      <section class="box"><h2>Hôm nay</h2><ul id="advice" class="list"></ul></section>
+      <section class="box"><h2>Có gì thay đổi</h2><ul id="changes" class="list"></ul></section>
+    </div>
+    <div class="row">
+      <section class="box grow">
+        <div class="head"><h2>Hộp tài nguyên</h2><p id="boxes-worth"></p></div>
+        <form id="boxes-form"><div class="scroll"><table id="boxes"></table></div><div class="head"><button>Lưu số hộp</button><p class="note" id="boxes-note"></p></div></form>
+      </section>
+      <section class="box"><h2>Nguồn thu nhập được tính</h2><p class="note" id="opts-note"></p><div id="opts"></div></section>
+    </div>
+    <section class="box"><h2>Quà</h2><ul id="gifts" class="list"></ul></section>
+  </div>
+</div>
+
+<div id="view-event" hidden>
+  <div class="hero"><div><h1 id="event-title">Event</h1><p id="fetched"></p></div></div>
+  <div id="event-top"></div>
+  <div id="event-cards"></div>
+  <section class="sect"><div class="head"><h2>Lịch</h2><p class="note" id="rhythm"></p></div><div id="event-plan" class="box"></div></section>
+  <div class="row">
+    <section class="box"><h2>Bài mới từ nhà phát hành</h2><ul id="news" class="list"></ul></section>
+    <section class="box"><h2>Vừa kết thúc</h2><ul id="ended" class="list"></ul></section>
+  </div>
+</div>
+
+<div id="view-union" hidden>
+  <div class="hero">
+    <div><h1 id="union-name">Union raid</h1><p id="union-phase"></p></div>
+    <label id="who-part" hidden>Lượt của<select id="who" class="field"></select></label>
+  </div>
+  <div class="tools">
+    <div class="switch" id="union-tabs" role="group" aria-label="Mùa đang xem" hidden><button type="button" value="plan"></button><button type="button" value="history"></button></div>
+    <button id="collect-union" disabled>Cập nhật union</button>
+    <p class="note" id="union-status" role="status"></p>
+  </div>
+  <div id="union-body" hidden>
+    <div id="union-mine"></div>
+    <section class="sect"><h2 id="bosses-title"></h2><div id="union-bosses" class="box"></div><div id="union-next"></div></section>
+    <section class="sect">
+      <div class="head"><h2>Lượt đánh của từng thành viên</h2><button type="button" id="copy" hidden>Chép danh sách</button></div>
+      <textarea id="copy-text" class="field" readonly hidden rows="12" aria-label="Danh sách lượt đánh để chép"></textarea>
+      <div id="union-members" class="box"></div>
+      <p class="note" id="union-short"></p>
+    </section>
+  </div>
+</div>
+
+<div id="view-mo-phong" hidden>
+  <div class="hero">
+    <div><h1>Mô phỏng</h1></div>
+    <div class="switch" id="sim-modes" role="group" aria-label="Chế độ"><button type="button" value="union">Union raid, 3 đội</button><button type="button" value="solo">Solo raid, 5 đội</button></div>
+  </div>
+  <div class="glow violet" id="sim-sum"><div><small>Tổng HP bắn được</small><output id="sim-total"></output></div><div id="sim-bars"></div><button type="button" id="sim-undo" disabled>Hoàn tác</button><p id="sim-status" role="status"></p></div>
+  <div class="beside">
+    <div><div id="sim-stage"></div><div id="sim-decks"></div></div>
+    <aside class="box" id="sim-side" tabindex="-1" aria-labelledby="sim-side-title" hidden>
+      <div class="head"><div><h3 id="sim-side-title"></h3><small id="sim-side-spot"></small></div><button type="button" id="sim-move">Đổi chỗ</button><button type="button" id="sim-drop">Bỏ ra</button><button type="button" id="sim-close">Đóng</button></div>
+      <div id="sim-side-body"></div>
+    </aside>
+  </div>
+</div>
+
+<div id="view-pvp" hidden>
+  <div class="hero">
+    <div><h1>Đội PVP từ nhân vật của bạn</h1><p id="pvp-status" role="status"></p></div>
+    <div class="switch" id="sides" role="group" aria-label="Tấn công hay phòng thủ"><button type="button" value="attack">Tấn công</button><button type="button" value="defense">Phòng thủ</button></div>
+  </div>
+  <div id="pvp-teams"></div>
+  <section id="foe-part" class="sect" hidden>
+    <div class="head"><h2>Theo đối thủ</h2>
+      <div class="switch" id="foe-modes" role="group" aria-label="Loại arena"><button type="button" value="rookie">Rookie</button><button type="button" value="special">Special</button><button type="button" value="champion">Champion</button></div></div>
+    <div class="tools"><div class="switch" id="foe-tabs" role="group" aria-label="Đối thủ đang xem"></div><button type="button" id="foe-add">Thêm đối thủ</button><button type="button" id="foe-drop">Xóa đối thủ này</button></div>
+    <div class="beside">
+      <div><div id="foe"></div><div class="box head" id="foe-end"><p id="foe-win"></p><p class="note" id="foe-status" role="status"></p><button type="button" id="foe-run" class="main" disabled>Tính toán</button></div></div>
+      <aside class="box" aria-label="Bảng chọn"><h3 id="foe-pick-title"></h3><div id="foe-pick"></div></aside>
+    </div>
+  </section>
+</div>
+</main>
+</body>
+</html>

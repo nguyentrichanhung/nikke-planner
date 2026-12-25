@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "NIKKE Planner",
+  "version": "1.4.0",
+  "description": "Đọc tài khoản NIKKE của bạn trên ShiftyPad và gửi về web NIKKE Planner do bạn tự chạy. Chỉ đọc, không dùng cookie.",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "alarms", "scripting"],
+  "host_permissions": ["https://www.blablalink.com/*", "http://127.0.0.1/*", "http://localhost/*"],
+  "icons": { "16": "icon-16.png", "32": "icon-32.png", "48": "icon-48.png", "128": "icon-128.png" },
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Cập nhật NIKKE Planner", "default_icon": { "16": "icon-16.png", "32": "icon-32.png" } },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "content_scripts": [
+    { "matches": ["https://www.blablalink.com/shiftyspad*"], "js": ["union.js", "collect.js"], "run_at": "document_idle" }
+  ]
+}

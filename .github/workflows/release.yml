@@ -1,0 +1,50 @@
+name: Đóng gói
+# Đẩy thẻ v1.2.3 thì dựng bản cho ba hệ điều hành và tạo release nháp; người giữ dự án xem lại rồi mới công bố.
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: read
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [windows-latest, macos-15, macos-15-intel, ubuntu-22.04]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt pyinstaller==6.22.3
+      - name: Thẻ phải trùng số phiên bản
+        run: python -c "import os, server; assert os.environ['GITHUB_REF_NAME'] == 'v' + server.__version__"
+      - name: Đóng gói và chạy thử
+        run: python packaging/build.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ${{ matrix.os }}
+          path: dist/*
+          if-no-files-found: error
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Tiện ích Chrome và mã kiểm tra
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          mkdir -p tmp/nikke-planner && cp extension/* tmp/nikke-planner/ && rm tmp/nikke-planner/*.test.js
+          (cd tmp && zip -qr "../dist/nikke-planner-extension-$version.zip" nikke-planner)
+          (cd dist && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt)
+          awk -v v="## $version" 'index($0, v) == 1 {on = 1; next} on && /^## / {exit} on' CHANGELOG.md > notes.md
+          test -s notes.md
+      - run: gh release create "$GITHUB_REF_NAME" --draft --verify-tag --title "NIKKE Planner ${GITHUB_REF_NAME#v}" --notes-file notes.md dist/*
+        env:
+          GH_TOKEN: ${{ github.token }}

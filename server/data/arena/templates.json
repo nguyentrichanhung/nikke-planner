@@ -1,0 +1,1494 @@
+[
+  {
+    "id": "moran-system-atk",
+    "name": {
+      "en": "Moran Attack System",
+      "zh-TW": "牡丹進攻體系",
+      "zh-CN": "牡丹进攻体系",
+      "ja": "モラン攻撃システム"
+    },
+    "archetype": "moran-system",
+    "mode": "attack",
+    "required": [
+      "moran-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "scarlet",
+          "scarlet-goddeath",
+          "snow-white-heavy-arms",
+          "maiden-ice-rose",
+          "scarlet-black-shadow",
+          "ada",
+          "harran",
+          "helm-treasure",
+          "liberalio",
+          "ein"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "emilia",
+          "trina",
+          "blanc",
+          "crown",
+          "ada",
+          "neon-vision-eye"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "noise",
+          "rapunzel",
+          "rosanna",
+          "rumani"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "nero",
+          "noah"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke"
+    ],
+    "counteredBy": [
+      "tactical-trio",
+      "sg-burst"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "Core meta system. Moran:Treasure tanks while DPS nukes. Multiple burst speed configurations.",
+      "zh-TW": "核心元數據體系。牡丹珍藏坦克承傷，DPS輸出核爆。多種爆裂速度配置。",
+      "zh-CN": "核心元数据体系。牡丹珍藏坦克承伤，DPS输出核爆。多种爆裂速度配置。",
+      "ja": "中核となるメタシステム。モラン：宝物がタンクを担い、DPSが殲滅する。複数のバースト速度構成が可能。"
+    }
+  },
+  {
+    "id": "moran-system-def",
+    "name": {
+      "en": "Moran Defense Wall",
+      "zh-TW": "牡丹防守堅壁",
+      "zh-CN": "牡丹防守坚壁",
+      "ja": "モラン防御壁"
+    },
+    "archetype": "moran-system",
+    "mode": "defense",
+    "required": [
+      "moran-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "scarlet",
+          "snow-white-heavy-arms",
+          "maiden-ice-rose",
+          "scarlet-black-shadow",
+          "ada",
+          "helm-treasure",
+          "ein",
+          "liberalio"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "emilia",
+          "blanc",
+          "trina",
+          "crown",
+          "ada"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "rapunzel",
+          "noise",
+          "nero",
+          "rosanna",
+          "jackal"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "bay-treasure",
+          "nero",
+          "centi",
+          "trina",
+          "noah"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "mermaid-disrupt"
+    ],
+    "counteredBy": [
+      "rosanna-counter",
+      "tactical-trio",
+      "sg-burst"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "Tank wall with revival/sustain. Moran:Treasure's damage reduction and revival create an extremely durable defense.",
+      "zh-TW": "坦克牆搭配復活/維持。牡丹珍藏的減傷和復活打造極為堅固的防守。",
+      "zh-CN": "坦克墙搭配复活/维持。牡丹珍藏的减伤和复活打造极为坚固的防守。",
+      "ja": "復活と持続力を備えたタンク壁。モラン：宝物のダメージ軽減と復活により、極めて堅固な防御を実現する。"
+    }
+  },
+  {
+    "id": "noah-biscuit-stall",
+    "name": {
+      "en": "Noah + Biscuit Stall",
+      "zh-TW": "諾雅 + 餅乾持久戰",
+      "zh-CN": "诺雅 + 饼干持久战",
+      "ja": "ノア + ビスケット 持久戦"
+    },
+    "archetype": "noah-stall",
+    "mode": "both",
+    "required": [
+      "noah",
+      "biscuit"
+    ],
+    "flex": [
+      {
+        "slot": 0,
+        "options": [
+          "helm-treasure",
+          "snow-white-heavy-arms",
+          "alice",
+          "anis-sparkling-summer",
+          "cinderella",
+          "vesti-tactical-upgrade",
+          "rapi-red-hood",
+          "neon-vision-eye"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "rapunzel",
+          "noise",
+          "bay-treasure",
+          "mast-romantic-maid",
+          "trina",
+          "anis-sparkling-summer",
+          "centi"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "jackal",
+          "centi",
+          "rosanna",
+          "little-mermaid",
+          "anis-star",
+          "cinderella",
+          "moran-treasure",
+          "rapunzel",
+          "rumani"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "II",
+      "II",
+      "I",
+      "I"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "rosanna-counter",
+      "tactical-trio"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "Classic sustain. DPS behind Noah's invincibility shield + Biscuit's defender immunity. Outlasts nuke teams.",
+      "zh-TW": "經典持久戰。DPS在諾雅無敵盾和餅乾防禦者免疫後方。耗過核爆隊。",
+      "zh-CN": "经典持久战。DPS在诺雅无敌盾和饼干防御者免疫后方。耗过核爆队。",
+      "ja": "クラシックな持久戦。ノアの無敵シールドとビスケットのディフェンダー無敵の後ろからDPSが攻撃。核爆チームを消耗戦で凌駕する。"
+    }
+  },
+  {
+    "id": "scarlet-jackal-nuke",
+    "name": {
+      "en": "Scarlet + Jackal Nuke",
+      "zh-TW": "紅蓮 + 豺狼核爆",
+      "zh-CN": "红莲 + 豺狼核爆",
+      "ja": "紅蓮 + ジャッカル 核爆"
+    },
+    "archetype": "scarlet-nuke",
+    "mode": "both",
+    "required": [
+      "scarlet",
+      "jackal"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "trina",
+          "noah",
+          "emilia",
+          "crown",
+          "anchor-innocent-maid"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "maiden-ice-rose",
+          "centi",
+          "trina",
+          "bay-treasure",
+          "anchor-innocent-maid",
+          "neon-vision-eye"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "rosanna",
+          "centi",
+          "trina",
+          "noise",
+          "rapunzel",
+          "anis-star"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "I",
+      "II",
+      "III",
+      "II"
+    ],
+    "preferredSpeed": "2RL",
+    "counters": [
+      "mermaid-disrupt"
+    ],
+    "counteredBy": [
+      "noah-stall",
+      "moran-system",
+      "blanc-indom",
+      "mermaid-disrupt",
+      "rosanna-counter",
+      "cat-team"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Fastest nuke team. Scarlet AoE burst + Jackal speed/link. Countered by tank/stall systems.",
+      "zh-TW": "最快核爆隊。紅蓮範圍爆裂 + 豺狼速度/連結。被坦克/持久體系克制。",
+      "zh-CN": "最快核爆队。红莲范围爆裂 + 豺狼速度/连结。被坦克/持久体系克制。",
+      "ja": "最速の核爆チーム。紅蓮のAoEバースト + ジャッカルの速度/リンク。タンク/持久戦システムに弱い。"
+    }
+  },
+  {
+    "id": "blanc-scarlet-nuke",
+    "name": {
+      "en": "Blanc + Scarlet Indomitable Nuke",
+      "zh-TW": "布蘭兒 + 紅蓮不屈核爆",
+      "zh-CN": "布兰儿 + 红莲不屈核爆",
+      "ja": "ブラン + 紅蓮 不屈核爆"
+    },
+    "archetype": "blanc-indom",
+    "mode": "both",
+    "required": [
+      "blanc",
+      "scarlet",
+      "jackal"
+    ],
+    "flex": [
+      {
+        "slot": 3,
+        "options": [
+          "centi",
+          "trina",
+          "maiden-ice-rose",
+          "noise"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "trina",
+          "centi",
+          "bay-treasure",
+          "takina",
+          "red-hood",
+          "rosanna"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "II",
+      "III",
+      "I",
+      "II",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "mermaid-disrupt"
+    ],
+    "counteredBy": [
+      "rosanna-counter",
+      "noah-stall",
+      "mermaid-disrupt"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Nuke behind Blanc's indomitability. Scarlet + Jackal burst while Blanc protects from counter-burst.",
+      "zh-TW": "不屈保護下的核爆。紅蓮 + 豺狼爆裂，布蘭兒保護隊伍免受反擊。",
+      "zh-CN": "不屈保护下的核爆。红莲 + 豺狼爆裂，布兰儿保护队伍免受反击。",
+      "ja": "ブランの不屈の後ろから核爆。紅蓮 + ジャッカルがバーストする間、ブランが反撃バーストから守る。"
+    }
+  },
+  {
+    "id": "little-mermaid-disrupt",
+    "name": {
+      "en": "Little Mermaid Disruption",
+      "zh-TW": "小美人魚干擾",
+      "zh-CN": "小美人鱼干扰",
+      "ja": "リトルマーメイド 妨害"
+    },
+    "archetype": "mermaid-disrupt",
+    "mode": "both",
+    "required": [
+      "little-mermaid"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "scarlet",
+          "maiden-ice-rose",
+          "scarlet-black-shadow",
+          "harran",
+          "ada",
+          "helm-treasure",
+          "liberalio",
+          "neon-vision-eye"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "trina",
+          "emilia",
+          "crown"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "centi",
+          "noise",
+          "rapunzel"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "takina"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "moran-system",
+      "noah-stall",
+      "blanc-indom",
+      "scarlet-nuke"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Little Mermaid's stun disrupts enemy burst chains. Pairs with any nuke DPS.",
+      "zh-TW": "小美人魚的暈眩打斷敵方爆裂鏈。與任何核爆輸出搭配。",
+      "zh-CN": "小美人鱼的晕眩打断敌方爆裂链。与任何核爆输出搭配。",
+      "ja": "リトルマーメイドのスタンが敵のバーストチェーンを妨害する。あらゆる核爆DPSと組み合わせ可能。"
+    }
+  },
+  {
+    "id": "helm-treasure-carry",
+    "name": {
+      "en": "Helm: Treasure DPS",
+      "zh-TW": "海倫珍藏主C",
+      "zh-CN": "海伦珍藏主C",
+      "ja": "ヘルム：宝物 主砲"
+    },
+    "archetype": "helm-carry",
+    "mode": "both",
+    "required": [
+      "helm-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "blanc",
+          "noah",
+          "emilia",
+          "crown"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "trina",
+          "biscuit",
+          "takina",
+          "bay-treasure"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "noise",
+          "rapunzel",
+          "rosanna"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "nero"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "II",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [],
+    "counteredBy": [
+      "scarlet-nuke"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Helm: Treasure as primary DPS. Strong burst damage with flexible support options.",
+      "zh-TW": "海倫珍藏作為主要DPS。強力爆裂傷害搭配靈活輔助選項。",
+      "zh-CN": "海伦珍藏作为主要DPS。强力爆裂伤害搭配灵活辅助选项。",
+      "ja": "ヘルム：宝物を主力DPSとして運用。柔軟な支援構成で強力なバーストダメージを発揮。"
+    }
+  },
+  {
+    "id": "rosanna-counter",
+    "name": {
+      "en": "Rosanna Dispel Counter",
+      "zh-TW": "羅珊娜驅散反制",
+      "zh-CN": "罗珊娜驱散反制",
+      "ja": "ロザンナ 解除反制"
+    },
+    "archetype": "rosanna-counter",
+    "mode": "attack",
+    "required": [
+      "rosanna"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "scarlet",
+          "maiden-ice-rose",
+          "scarlet-black-shadow",
+          "harran",
+          "ada",
+          "helm-treasure"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "trina",
+          "emilia",
+          "crown"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "centi",
+          "noise",
+          "rapunzel"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "takina"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "blanc-indom",
+      "scarlet-nuke"
+    ],
+    "counteredBy": [
+      "moran-system"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Rosanna's S1 dispels Jackal links and buffs. Essential attack counter vs indomitable and link-based defenses.",
+      "zh-TW": "羅珊娜的S1驅散豺狼連結和增益。對抗不屈和連結型防守的必要進攻反制。",
+      "zh-CN": "罗珊娜的S1驱散豺狼连结和增益。对抗不屈和连结型防守的必要进攻反制。",
+      "ja": "ロザンナのS1がジャッカルのリンクやバフを解除する。不屈やリンク基盤の防御に対する必須の攻撃反制。"
+    }
+  },
+  {
+    "id": "nayuta-carry",
+    "name": {
+      "en": "Nayuta Carry",
+      "zh-TW": "娜由塔主C",
+      "zh-CN": "娜由塔主C",
+      "ja": "ナユタ 主砲"
+    },
+    "archetype": "nayuta-carry",
+    "mode": "both",
+    "required": [
+      "nayuta"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "helm-treasure",
+          "privaty-treasure",
+          "maiden-ice-rose",
+          "scarlet-black-shadow",
+          "ada",
+          "emilia",
+          "cinderella"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "moran-treasure",
+          "red-hood",
+          "label",
+          "noah",
+          "blanc",
+          "noise",
+          "bay-treasure"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "rumani",
+          "jackal",
+          "centi",
+          "rapunzel",
+          "little-mermaid",
+          "snow-white-heavy-arms",
+          "laplace-treasure",
+          "anis"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "nero",
+          "emilia",
+          "laplace-treasure"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "II",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [],
+    "counteredBy": [
+      "scarlet-nuke"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Nayuta as the carry beside Helm: Treasure. Red Hood's buff or a Moran/Label front line keeps her alive long enough for a comeback burst.",
+      "zh-TW": "娜由塔搭配海倫 珍藏擔任主力。小紅帽的增益或牡丹／蕾貝兒前排讓她存活到爆裂逆轉。",
+      "zh-CN": "娜由塔搭配海伦 珍藏担任主力。小红帽的增益或牡丹／蕾贝儿前排让她存活到爆裂逆转。",
+      "ja": "ヘルム：宝物と並ぶナユタ主軸の編成。レッドフードのバフ、またはモラン／レーベルの前衛でナユタを生存させ、バーストで逆転する。"
+    }
+  },
+  {
+    "id": "cinderella-carry",
+    "name": {
+      "en": "Cinderella Carry",
+      "zh-TW": "灰姑娘主C",
+      "zh-CN": "灰姑娘主C",
+      "ja": "シンデレラ 主砲"
+    },
+    "archetype": "cinderella-carry",
+    "mode": "both",
+    "required": [
+      "cinderella"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "noah",
+          "blanc",
+          "noise",
+          "bay-treasure"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "biscuit",
+          "rapunzel",
+          "takina",
+          "mast-romantic-maid"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "centi",
+          "rosanna",
+          "little-mermaid"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "nero"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "II",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [],
+    "counteredBy": [
+      "scarlet-nuke"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Cinderella as alternative DPS carry. Good in stall compositions when Alice is used elsewhere.",
+      "zh-TW": "灰姑娘作為替代DPS主C。愛麗絲被其他隊伍使用時的好選擇。",
+      "zh-CN": "灰姑娘作为替代DPS主C。爱丽丝被其他队伍使用时的好选择。",
+      "ja": "シンデレラを代替DPS主砲として運用。アリスが他で使用される場合の持久戦構成に適する。"
+    }
+  },
+  {
+    "id": "cat-team",
+    "name": {
+      "en": "Cat Team (Nero + Moran)",
+      "zh-TW": "貓隊 (尼羅 + 牡丹)",
+      "zh-CN": "猫队 (尼罗 + 牡丹)",
+      "ja": "キャットチーム (ネロ + モラン)"
+    },
+    "archetype": "cat-team",
+    "mode": "both",
+    "required": [
+      "nero",
+      "moran-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "helm-treasure",
+          "cinderella",
+          "scarlet",
+          "ada",
+          "nayuta"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "rapunzel",
+          "noise",
+          "bay-treasure",
+          "biscuit"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "jackal",
+          "rosanna"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "II",
+      "III",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "tactical-trio"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "~100% damage reduction via Moran tank + Nero DR stacking. Outlasts most compositions.",
+      "zh-TW": "透過牡丹坦克 + 尼羅減傷疊加達到約100%減傷。可耗過大多數陣容。",
+      "zh-CN": "通过牡丹坦克 + 尼罗减伤叠加达到约100%减伤。可耗过大多数阵容。",
+      "ja": "モランタンク + ネロのダメージ軽減スタックで約100%のダメージ軽減。ほとんどの構成を持久戦で凌駕する。"
+    }
+  },
+  {
+    "id": "tactical-trio",
+    "name": {
+      "en": "Tactical Upgrade Trio",
+      "zh-TW": "戰術升級三人組",
+      "zh-CN": "战术升级三人组",
+      "ja": "タクティカル・アップ 三人組"
+    },
+    "archetype": "tactical-trio",
+    "mode": "attack",
+    "required": [
+      "vesti-tactical-upgrade",
+      "eunhwa-tactical-upgrade",
+      "emma-tactical-upgrade"
+    ],
+    "flex": [
+      {
+        "slot": 3,
+        "options": [
+          "rosanna",
+          "jackal",
+          "centi",
+          "noise"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "flora-treasure",
+          "mast",
+          "centi",
+          "trina",
+          "bay-treasure",
+          "blanc"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "II",
+      "I",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "2RL",
+    "counters": [
+      "moran-system",
+      "cat-team",
+      "noah-stall"
+    ],
+    "counteredBy": [
+      "scarlet-nuke"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Pre-burst kill archetype. Emma:TU+Eunhwa:TU+Vesti:TU combine for instant kill pressure before opponent bursts. Universal counter to stall/tank teams.",
+      "zh-TW": "爆裂前擊殺體系。艾瑪戰術+銀華戰術+貝斯蒂戰術組合在對手爆裂前施加即殺壓力。萬用克制持久/坦克隊。",
+      "zh-CN": "爆裂前击杀体系。艾玛战术+银华战术+贝斯蒂战术组合在对手爆裂前施加即杀压力。万用克制持久/坦克队。",
+      "ja": "バースト前キルのアーキタイプ。エマ：タクティカル・アップ + ウンファ：タクティカル・アップ + ベスティー：タクティカル・アップの組み合わせで、相手がバーストする前に即死圧力を与える。持久戦/タンクチームへの万能反制。"
+    }
+  },
+  {
+    "id": "sg-burst",
+    "name": {
+      "en": "Shotgun Burst",
+      "zh-TW": "霰彈爆裂",
+      "zh-CN": "霰弹爆裂",
+      "ja": "ショットガン爆撃"
+    },
+    "archetype": "sg-burst",
+    "mode": "attack",
+    "required": [
+      "rosanna"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "blanc",
+          "noah",
+          "crown",
+          "noise"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "drake-treasure",
+          "isabel",
+          "neve",
+          "drake",
+          "noir"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "little-mermaid",
+          "ludmilla",
+          "centi"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "bay-treasure",
+          "biscuit"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "II",
+      "III",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "moran-system",
+      "cat-team"
+    ],
+    "counteredBy": [
+      "noah-stall",
+      "blanc-indom"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Rosanna sacrifice + SG concentrated fire. Kills key targets before burst via shotgun damage. Counters Moran/Peony tank teams.",
+      "zh-TW": "羅珊娜犧牲 + 霰彈集火。透過霰彈傷害在爆裂前擊殺關鍵目標。克制牡丹坦克隊。",
+      "zh-CN": "罗珊娜牺牲 + 霰弹集火。通过霰弹伤害在爆裂前击杀关键目标。克制牡丹坦克队。",
+      "ja": "ロザンナの犠牲 + SG集中砲火。ショットガンのダメージでバースト前に主要ターゲットを撃破する。モラン/牡丹タンクチームへの反制。"
+    }
+  },
+  {
+    "id": "anis-star-neon",
+    "name": {
+      "en": "Anis: Star + Neon Nuke",
+      "zh-TW": "阿妮斯：超級巨星 + 尼恩核爆",
+      "zh-CN": "阿妮斯：超级巨星 + 尼恩核爆",
+      "ja": "アニス：スター + ネオン 核爆"
+    },
+    "archetype": "anis-star-system",
+    "mode": "both",
+    "required": [
+      "anis-star",
+      "neon-vision-eye"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "crown",
+          "trina",
+          "emilia",
+          "anchor-innocent-maid",
+          "mast-romantic-maid"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "rapunzel",
+          "noise",
+          "avistar",
+          "anis-sparkling-summer"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "bay-treasure",
+          "biscuit",
+          "trina"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "mermaid-disrupt"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "SSS-tier B1 defender with elite burst generation, paired with Neon: Vision Eye's B3 nuke. Survivability shell that outlasts nuke teams.",
+      "zh-TW": "SSS級B1防禦者，充能能力頂尖，搭配尼恩：透視之眼的B3核爆。持久體系，可耗過核爆隊。",
+      "zh-CN": "SSS级B1防御者，充能能力顶尖，搭配尼恩：透视之眼的B3核爆。持久体系，可耗过核爆队。",
+      "ja": "SSSティアのB1ディフェンダー。最高峰のバースト生成に、ネオン：ビジョン・アイのB3核爆を組み合わせる。核爆チームを凌ぐ持久戦システム。"
+    }
+  },
+  {
+    "id": "privaty-stun",
+    "name": {
+      "en": "Privaty + Maiden Stun Lock",
+      "zh-TW": "普麗瓦蒂 + 梅登暈眩鎖",
+      "zh-CN": "普丽瓦蒂 + 梅登晕眩锁",
+      "ja": "プリバティ + メイデン スタンロック"
+    },
+    "archetype": "privaty-stun",
+    "mode": "both",
+    "required": [
+      "privaty-treasure",
+      "maiden"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "trina",
+          "crown",
+          "anchor-innocent-maid",
+          "mast-romantic-maid",
+          "naga"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "jackal",
+          "rapunzel",
+          "noise",
+          "rouge",
+          "tia"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "bay-treasure",
+          "biscuit",
+          "trina"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "III",
+      "III",
+      "II",
+      "I",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "noah-stall",
+      "moran-system"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Maiden taunts the whole enemy team for 10 sec so Privaty's stun burst lands on the full line, breaking their burst chain before it fires.",
+      "zh-TW": "梅登全體嘲諷10秒，讓普麗瓦蒂的暈眩爆裂命中全隊，在對方爆裂鏈發動前打斷。",
+      "zh-CN": "梅登全体嘲讽10秒，让普丽瓦蒂的晕眩爆裂命中全队，在对方爆裂链发动前打断。",
+      "ja": "メイデンが敵全体を10秒挑発し、プリバティのスタンバーストを全体に当てて相手のバーストチェーンを発動前に断ち切る。"
+    }
+  },
+  {
+    "id": "jackal-bay-share",
+    "name": {
+      "en": "Jackal + Bay Damage Share",
+      "zh-TW": "豺狼 + 貝伊傷害分攤",
+      "zh-CN": "豺狼 + 贝伊伤害分摊",
+      "ja": "ジャッカル + ベイ ダメージ分散"
+    },
+    "archetype": "share-wall",
+    "mode": "both",
+    "required": [
+      "jackal",
+      "bay-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "helm-treasure",
+          "scarlet-black-shadow",
+          "liberalio",
+          "maiden-ice-rose",
+          "milk-blooming-bunny",
+          "ein"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "mast-romantic-maid",
+          "anchor-innocent-maid",
+          "blanc",
+          "poli-treasure",
+          "trina"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "trina",
+          "noise",
+          "rapunzel"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "II",
+      "III",
+      "II",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "scarlet-nuke",
+      "blanc-indom"
+    ],
+    "counteredBy": [
+      "noah-stall",
+      "mermaid-disrupt"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Two overlapping damage-share layers spread the opening nuke across the team instead of deleting one target. Blunts burst-alpha comps rather than out-racing them.",
+      "zh-TW": "兩層傷害分攤重疊，將對方首波核爆分散至全隊而非秒殺單一目標。以承傷而非搶速剋制爆發隊。",
+      "zh-CN": "两层伤害分摊重叠，将对方首波核爆分散至全队而非秒杀单一目标。以承伤而非抢速克制爆发队。",
+      "ja": "2層のダメージ分散が相手の初撃核爆をチーム全体に分散させ、単体撃破を許さない。速度勝負ではなく耐久でバースト型を封じる。"
+    }
+  },
+  {
+    "id": "anis-star-marian",
+    "name": {
+      "en": "Anis: Star + Marian: Queen Wipe",
+      "zh-TW": "阿妮斯：超級巨星 + 瑪麗安：女王清場",
+      "zh-CN": "阿妮斯：超级巨星 + 玛丽安：女王清场",
+      "ja": "アニス：スター + マリアン：クイーン 全体攻撃"
+    },
+    "archetype": "anis-star-system",
+    "mode": "attack",
+    "required": [
+      "anis-star",
+      "marian-queen"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "blanc",
+          "crown",
+          "trina"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "biscuit",
+          "bay-treasure",
+          "centi"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "helm-treasure",
+          "cinderella",
+          "maiden"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "II",
+      "III"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [],
+    "counteredBy": [
+      "scarlet-nuke"
+    ],
+    "priority": 3,
+    "notes": {
+      "en": "Attack-only wipe. Anis: Star carries burst generation while Marian: Queen's burst hits the whole enemy team. Marian generates almost no burst herself and is fragile before her burst fires.",
+      "zh-TW": "僅限進攻的清場隊。阿妮斯：超級巨星負責充能，瑪麗安：女王的爆裂技攻擊敵方全體。瑪麗安本身幾乎不提供充能，爆裂前較為脆弱。",
+      "zh-CN": "仅限进攻的清场队。阿妮斯：超级巨星负责充能，玛丽安：女王的爆裂技攻击敌方全体。玛丽安本身几乎不提供充能，爆裂前较为脆弱。",
+      "ja": "攻撃専用の全体攻撃編成。アニス：スターがバーストゲージを稼ぎ、マリアン：クイーンのバーストが敵全体を攻撃する。マリアン自身はほとんどゲージを稼げず、バースト前は倒されやすい。"
+    }
+  },
+  {
+    "id": "soda-laplace-stun",
+    "name": {
+      "en": "Soda + Laplace: Ultimate Hero Stun Rush",
+      "zh-TW": "索達 + 拉普拉斯：究極英雄 暈眩速攻",
+      "zh-CN": "索达 + 拉普拉斯：究极英雄 眩晕速攻",
+      "ja": "ソーダ + ラプラス：アルティメットヒーロー スタン速攻"
+    },
+    "archetype": "soda-laplace",
+    "mode": "both",
+    "required": [
+      "soda",
+      "laplace-ultimate-hero",
+      "centi-treasure"
+    ],
+    "flex": [
+      {
+        "slot": 3,
+        "options": [
+          "trina"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "anis",
+          "helm-treasure",
+          "jackal",
+          "noise"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "III",
+      "II",
+      "II",
+      "III"
+    ],
+    "preferredSpeed": "2RL",
+    "counters": [
+      "anis-star-system",
+      "sg-burst"
+    ],
+    "counteredBy": [
+      "tactical-trio",
+      "noah-launcher"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "2RL rush. Soda's stun stops the enemy's key defensive support, usually Noah, just before Laplace: Ultimate Hero's burst lands. Place Soda in the centre; she needs no investment. Centi: Treasure keeps the team alive.",
+      "zh-TW": "2RL速攻。索達的暈眩在拉普拉斯：究極英雄爆裂命中前封住敵方關鍵防禦輔助（通常是諾雅）。索達放在中間位置，無需培養。桑迪 珍藏負責維持全隊生存。",
+      "zh-CN": "2RL速攻。索达的眩晕在拉普拉斯：究极英雄爆裂命中前封住敌方关键防御辅助（通常是诺雅）。索达放在中间位置，无需培养。桑迪 珍藏负责维持全队生存。",
+      "ja": "2RL速攻。ソーダのスタンで相手の防御役（主にノア）を止め、その直後にラプラス：アルティメットヒーローのバーストを当てる。ソーダは中央に配置し、育成は不要。センチ：宝物が耐久を支える。"
+    }
+  },
+  {
+    "id": "anis-star-indom",
+    "name": {
+      "en": "Anis: Star + Blanc + Biscuit Indomitable",
+      "zh-TW": "阿妮斯：超級巨星 + 布蘭兒 + 餅乾 不屈",
+      "zh-CN": "阿妮斯：超级巨星 + 布兰儿 + 饼干 不屈",
+      "ja": "アニス：スター + ブラン + ビスケット 不屈"
+    },
+    "archetype": "anis-star-system",
+    "mode": "both",
+    "required": [
+      "anis-star",
+      "blanc",
+      "biscuit"
+    ],
+    "flex": [
+      {
+        "slot": 3,
+        "options": [
+          "privaty-treasure",
+          "anis-sparkling-summer",
+          "vesti-tactical-upgrade",
+          "neon-vision-eye",
+          "cinderella"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "maiden-ice-rose",
+          "cinderella",
+          "mihara-bonding-chain",
+          "helm-treasure"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "II",
+      "II",
+      "III",
+      "III"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "soda-laplace",
+      "tactical-trio"
+    ],
+    "counteredBy": [
+      "noah-launcher"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "Late-burst indomitable shell. Biscuit's taunt protection sits on Anis: Star while Blanc's indomitability carries the team through the enemy burst. The second attacker is the flex: Privaty for a full-team stun, or Anis: Sparkling Summer for damage.",
+      "zh-TW": "後手爆裂的不屈體系。餅乾保護阿妮斯：超級巨星，布蘭兒的不屈讓全隊撐過敵方爆裂。第二輸出位可自由調整：普麗瓦蒂提供全體暈眩，阿妮斯：閃耀夏日提供傷害。",
+      "zh-CN": "后手爆裂的不屈体系。饼干保护阿妮斯：超级巨星，布兰儿的不屈让全队撑过敌方爆裂。第二输出位可自由调整：普丽瓦蒂提供全体眩晕，阿妮斯：闪耀夏日提供伤害。",
+      "ja": "後出しバーストの不屈編成。ビスケットがアニス：スターを守り、ブランの不屈で相手のバーストを耐える。2人目のアタッカーは自由枠で、プリバティなら全体スタン、アニス：スパークリングサマーなら火力を補える。"
+    }
+  },
+  {
+    "id": "jackal-blanc-indom",
+    "name": {
+      "en": "Jackal + Blanc Indomitable",
+      "zh-TW": "豺狼 + 布蘭兒 不屈",
+      "zh-CN": "豺狼 + 布兰儿 不屈",
+      "ja": "ジャッカル + ブラン 不屈"
+    },
+    "archetype": "blanc-indom",
+    "mode": "both",
+    "required": [
+      "jackal",
+      "blanc"
+    ],
+    "flex": [
+      {
+        "slot": 2,
+        "options": [
+          "vesti-tactical-upgrade",
+          "snow-white-heavy-arms",
+          "scarlet-goddeath"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "ada",
+          "anis-star",
+          "maiden-ice-rose",
+          "centi"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "maiden-ice-rose",
+          "neon-vision-eye",
+          "helm-treasure",
+          "drake-treasure",
+          "emilia",
+          "ada"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "I",
+      "II",
+      "III",
+      "III",
+      "III"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "noah-stall"
+    ],
+    "counteredBy": [
+      "tactical-trio",
+      "rosanna-counter"
+    ],
+    "priority": 1,
+    "notes": {
+      "en": "Jackal's link plus Blanc's indomitability around one main attacker, usually Vesti: Tactical Upgrade or Snow White: Heavy Arms. Put Jackal first and Blanc fourth. Rosanna removes the link, and the Tactical Upgrade trio breaks through it.",
+      "zh-TW": "以豺狼連結加布蘭兒不屈保護一名主力輸出，通常是貝斯蒂：戰術升級或白雪公主：重型武裝。豺狼放1號位，布蘭兒放4號位。羅珊娜可解除連結，戰術升級三人組可強行突破。",
+      "zh-CN": "以豺狼连结加布兰儿不屈保护一名主力输出，通常是贝斯蒂：战术升级或白雪公主：重型武装。豺狼放1号位，布兰儿放4号位。罗珊娜可解除连结，战术升级三人组可强行突破。",
+      "ja": "ジャッカルのリンクとブランの不屈で主力アタッカー1人を守る編成。主力はベスティー：タクティカル・アップかスノーホワイト：ヘビーアームズ。ジャッカルは1番、ブランは4番に置く。ロザンナにリンクを解除され、タクティカル・アップ3人組に突破されやすい。"
+    }
+  },
+  {
+    "id": "noah-launcher",
+    "name": {
+      "en": "Noah Launcher Rush",
+      "zh-TW": "諾雅火箭筒速攻",
+      "zh-CN": "诺雅火箭筒速攻",
+      "ja": "ノア ランチャー速攻"
+    },
+    "archetype": "noah-launcher",
+    "mode": "both",
+    "required": [
+      "noah"
+    ],
+    "flex": [
+      {
+        "slot": 1,
+        "options": [
+          "noise",
+          "rumani",
+          "jackal"
+        ]
+      },
+      {
+        "slot": 2,
+        "options": [
+          "neon-vision-eye",
+          "liberalio"
+        ]
+      },
+      {
+        "slot": 3,
+        "options": [
+          "liberalio",
+          "laplace-treasure",
+          "neon-vision-eye",
+          "centi"
+        ]
+      },
+      {
+        "slot": 4,
+        "options": [
+          "centi",
+          "rumani",
+          "jackal",
+          "noise"
+        ]
+      }
+    ],
+    "burstSlots": [
+      "II",
+      "I",
+      "III",
+      "III",
+      "II"
+    ],
+    "preferredSpeed": "3RL",
+    "counters": [
+      "soda-laplace",
+      "anis-star-system"
+    ],
+    "counteredBy": [
+      "blanc-indom",
+      "noah-stall"
+    ],
+    "priority": 2,
+    "notes": {
+      "en": "Rocket launcher burst generation behind Noah's invincibility, finishing with Liberalio or Neon: Vision Eye. Neon in slot 2 with Noah in slot 4 is the standard answer to the Soda + Laplace stun rush.",
+      "zh-TW": "以火箭筒充能配合諾雅的無敵，由莉貝雷利奧或尼恩：透視之眼收尾。尼恩放2號位、諾雅放4號位，是對付索達 + 拉普拉斯暈眩速攻的標準解法。",
+      "zh-CN": "以火箭筒充能配合诺雅的无敌，由莉贝雷利奥或尼恩：透视之眼收尾。尼恩放2号位、诺雅放4号位，是对付索达 + 拉普拉斯眩晕速攻的标准解法。",
+      "ja": "ランチャーでゲージを稼ぎ、ノアの無敵で守りつつリバーレリオかネオン：ビジョン・アイで決める編成。ネオンを2番、ノアを4番に置く形がソーダ + ラプラスのスタン速攻への定番の対策。"
+    }
+  }
+]

@@ -1,0 +1,234 @@
+{
+"data": {
+"version_event": {
+"items": [
+{
+"banner": "EVENT_BANNER_ACPUHOHOHOLDIT",
+"description": "Go to the surface and find the unknown sender behind the mysterious voice message.",
+"end_time": "1798660799",
+"name": "No Caller ID",
+"rewards": [
+{
+"module": "material",
+"name": "Christmas Gift",
+"resource_id": "icn_event_story_currency_acpuhohoholdit",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "livewallpaper/si",
+"name": "A.C.P.U.! HO HO HOLD IT!",
+"resource_id": "EventScene_acpuhohoholdit_01_si",
+"reward_type": "LiveWallpaper",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Memory Film",
+"resource_id": "icn_event_archive_ticket",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Credit Case",
+"resource_id": "icn_consume_gold_r",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Core Dust Case",
+"resource_id": "icn_consume_character_exp2_r",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Ultra Boost Module",
+"resource_id": "icn_material_equipment_exp_sr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Growth Set: 1H",
+"resource_id": "icn_consume_bundlebox",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Advanced Recruit Voucher",
+"resource_id": "im_3002",
+"reward_type": "Currency",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Profile Custom Pack",
+"resource_id": "icn_consume_randombox_profile_card_common",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Central Government Supply Chest I",
+"resource_id": "icn_consume_selectbox",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Ultra-Double Boost Module",
+"resource_id": "icn_material_equipment_exp_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "profile_sticker/si",
+"name": "A.C.P.U.! HO HO HOLD IT! Premium Background",
+"resource_id": "si_profile_bg_acpuhohoholdit_01",
+"reward_type": "ProfileCardObject",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Growth Set: 4H",
+"resource_id": "icn_consume_bundlebox",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Skill Manual Box",
+"resource_id": "icn_consume_selectbox_skill_device_A_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Tetra VIP Spa Voucher",
+"resource_id": "icn_material_present_tetra_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Burst Manual Box",
+"resource_id": "icn_consume_selectbox_skill_device_B_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Darling for a Day",
+"resource_id": "icn_material_present_all_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Elysion VIP Buffet Voucher",
+"resource_id": "icn_material_present_elysion_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+}
+],
+"start_time": "1796266800",
+"type": "FieldHubEvent"
+},
+{
+"banner": "EVENT_BANNER_LOGIN_COZYROZYXMAS",
+"description": "During the event, complete the daily logins to obtain rewards.",
+"end_time": "1799092799",
+"name": "Daily Login Event",
+"rewards": [
+{
+"module": "material",
+"name": "Darling for a Day",
+"resource_id": "icn_material_present_all_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Central Government Supply Chest I",
+"resource_id": "icn_consume_selectbox",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Ultra-Double Boost Module",
+"resource_id": "icn_material_equipment_exp_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Skill Manual Box",
+"resource_id": "icn_consume_selectbox_skill_device_A_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Missilis VIP Card",
+"resource_id": "icn_material_present_missilis_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Burst Manual Box",
+"resource_id": "icn_consume_selectbox_skill_device_B_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Tetra VIP Spa Voucher",
+"resource_id": "icn_material_present_tetra_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Elysion VIP Buffet Voucher",
+"resource_id": "icn_material_present_elysion_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "material",
+"name": "Pilgrim Supply Set Voucher",
+"resource_id": "icn_material_present_pilgrim_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "consume",
+"name": "Code Manual Selection Box",
+"resource_id": "icn_consume_selectbox_new_skill_device_element_ssr",
+"reward_type": "Item",
+"skin_index": "0"
+},
+{
+"module": "costume",
+"name": "Squishy Muffler",
+"resource_id": "355",
+"reward_type": "CharacterCostume",
+"skin_index": "1"
+}
+],
+"start_time": "1796673600",
+"type": "LoginEvent"
+}
+],
+"module_id": "8185753354846689530",
+"module_type": "version_event",
+"subscribe_status": 0
+}
+}
+}

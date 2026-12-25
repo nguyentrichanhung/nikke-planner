@@ -1,0 +1,19 @@
+.venv
+__pycache__/
+.pytest_cache/
+build/
+dist/
+
+# Dữ liệu và cài đặt riêng của người dùng
+.env
+planner.db*
+server.log
+backup/
+
+# Ảnh của game, tài liệu nháp trên máy người phát triển
+tests/fixtures/raid/*.jpg
+docs/20*.md
+design/
+spike/
+DESIGN.md
+nikke-planner-extension.zip

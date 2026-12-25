@@ -1,0 +1,1141 @@
+{
+"5147": {
+"code": 5147,
+"name": "Emma: Tactical Upgrade",
+"el": 1,
+"cls": "Supporter",
+"step": 1,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nEnvironment Setup\nFunction: Sprays a solution into the surroundings to create an advantageous battlefield.\nEffect 1: Damage Taken ▲ 3.9% for 10 sec.\nEffect 1 Targets: All enemies (including those that appear during Environment Setup)\n\nEffect 2: Environment Setup: Restores HP equal to 2.32% of the skill user's final max HP every second for 10 sec.\nEffect 2 Targets: All allies\n\nRecurring interval: 30 sec\n\n■ Activates when the enemy appears. Affects self.\nExposure (Cannot be removed)\nEffect: Attract: Taunts all enemies continuously.",
+"■ Activates as long as this unit is still alive.\nLT Formation\nFunction: Issues advantageous combat tactics to the targets.\nEffect 1: Affects all allies from the same squad. Critical Damage ▲ 23.51% continuously.\nEffect 2: Affects all allies. Projectile Explosion Damage ▲ 2.32% continuously.\n\nBonus effects while this unit is in the AS Formation state:\nEffect 1: Affects all allies. True Damage ▲ 30.97% continuously.\nEffect 2: Affects all allies. Projectile Explosion Damage ▲ 3.09% continuously.\nEffect 3: Affects self. Exposure activation disabled continuously.\nEffect 4: Affects self. Recurring interval of Environment Setup ▼ 20 sec continuously.",
+"■ Affects all allies.\nBattlefield Formation: ATK ▲ 40.07% of the skill user's ATK for 10 sec.\n■ Activates if this unit is in the Environment Setup state. Affects self.\nEnhanced Environment Setup\nFunction: Enhances Environment Setup.\nDuration: 10 sec.\nEffect 1: The \"Damage Taken\" multiplier of Environment Setup is scaled by 100%.\nEffect 1 Targets: All enemies\n\nEffect 2: Incoming Healing ▲ 29.04%.\nEffect 2 Targets: All allies"
+]
+},
+"5054": {
+"code": 5054,
+"name": "Biscuit",
+"el": 4,
+"cls": "Supporter",
+"step": 2,
+"cd": 40.0,
+"atk": 199106,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 28000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates at the end of Full Burst. Affects all Attacker allies. \nNormal Attack Critical Rate ▲ 5.77% for 10 sec. \nRestores HP equal to 1.53% of the skill user's final max HP every second for 10 sec.",
+"■ Activates when a Defender ally's HP falls below 50%. Affects the target Defender ally.\nInvulnerable for 5 sec. Activates 2 time(s) per battle.\nRestores HP equal to 23.26% of the skill user's final max HP. Activates 2 time(s) per battle.",
+"■ Affects 2 random ally unit(s) whose cover has been destroyed.\nRebuilds cover with 93.6% HP.\n■ Affects all Supporter allies.\nATK ▲ 43.08% for 10 sec.\nRestores HP equal to 55.44% of attack damage. Lasts for 10 sec."
+]
+},
+"5014": {
+"code": 5014,
+"name": "Julia",
+"el": 5,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "AR",
+"dmg": 0.1407,
+"pellets": 1,
+"ammo": 60,
+"reload": 120,
+"rpm": 720,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 4000
+},
+"hp": 5375884,
+"skills": [
+"■ Affects self.\nCritical Rate ▲ 26.04% for 10 sec.\nATK ▲ 20% for 10 sec.\nNormal Attack Critical Rate ▲ 36.16% for 10 sec.",
+"■ Activates after landing 6 critical hit(s) with normal attacks. Affects self.\nCrescendo: Critical Damage ▲ 24.79%. Stacks up to 5 times and lasts for 15 sec.\n■ Activates after landing 8 critical hit(s) with normal attacks. Affects the target(s).\nMarcato: Deals 88% of final ATK as additional damage.\n■ Activates if Marcato lands as a crit attack. Affects the same target.\nDeals 100% of final ATK as additional damage.\n■ Activates at the start of battle. Affects self.\nForcefully uses Skill 1.",
+"■ Affects random enemies.\nDeals 544.5% of final ATK as damage. Attacks sequentially 5 times.\n■ Activates when Crescendo is at max stacks. Affects the same target.\nDeals 544.5% of final ATK as additional damage."
+],
+"treasure": 1
+},
+"5149": {
+"code": 5149,
+"name": "Eunhwa: Tactical Upgrade",
+"el": 1,
+"cls": "Attacker",
+"step": 2,
+"cd": 20.0,
+"atk": 238927,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when using Burst Skill. Affects self.\nCamouflage: Prevents being targeted by single-target attacks for 5 sec. This effect is removed upon taking a direct hit.\n■ Activates when performing a Full Charge attack during Full Burst. Affects self.\nCamouflage: Prevents being targeted by single-target attacks for 5 sec. This effect is removed upon taking a direct hit.\n■ Activates only when in the Camouflage state. Affects self.\nNormal attacks deal true damage continuously.\nTrue Damage ▲ 42.24% continuously.",
+"■ Activates as long as this unit is alive.\nAS Formation\nFunction: Issues advantageous combat tactics to the targets.\nEffect 1: Affects all allies from the same squad. Critical Rate ▲ 8.16% continuously.\nEffect 2: Affects all allies. Charge Damage ▲ 41.81% continuously.\nEffect 3: Affects self. ATK ▲ 42.24% continuously.\n\nBonus effects while this unit is in the LT Formation state:\nEffect 1: Affects all allies. Projectile Explosion Damage ▲ 5.11% continuously.\nEffect 2: Affects all allies. True Damage ▲ 30.97% continuously.",
+"■ Affects self.\nChanges the weapon in use.\nCharge Time: 0.3 sec\nDamage: 105.6% of final ATK as true damage\nFull Charge Damage: 300% of damage\nMax Ammunition Capacity: 1\nNote: Fires an Exploding Bullet dealing area-of-effect damage. \nAdditional Effect:\nAffects the targets hit.\nExplosive Round: Damage Taken ▲ 27.87% for 10 sec."
+]
+},
+"5137": {
+"code": 5137,
+"name": "Little Mermaid",
+"el": 3,
+"cls": "Supporter",
+"step": 1,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "SMG",
+"dmg": 0.1012,
+"pellets": 1,
+"ammo": 120,
+"reload": 100,
+"rpm": 1440,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 2000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates only when this unit is in the Focusing state. Affects all allies.\nFocuses fire continuously.\n■ Activates when Full Burst ends. Affects all allies.\nCooldown of Burst Skill ▼ 7.48 sec.\n■ Activates when entering Full Burst. Affects all allies.\nAttack Damage ▲ 4% for 10 sec.\n■ Activates each time the total ammo expended by allies reaches 400. Affects all allies.\nFills Burst Gauge by 37%.",
+"■ Activates when the enemy appears. Affects the target.\nBubble: Damage Taken ▲ 5.05% continuously.\n■ Activates after landing 50 normal attacks. Affects the target if the target is in the Bubble state.\nExplosive Bubble: Damage Taken ▲ 5.05% continuously.\nStuns for 3 sec.\nRemoves Bubble.\n■ Activates every 1 sec only during Full Burst. Affects random enemy units.\nDeals 63.36% of final ATK as damage. Attacks sequentially 4 times.\n■ Activates each time the total ammo expended by allies reaches 500. Affects random enemy units.\nBubble Barrage: Deals 85% of final ATK as damage. Attacks sequentially 10 times.",
+"■ Affects all allies.\nAttack Damage ▲ 10.13% for 10 sec.\nReloads 33.26% of ammo.\n■ Affects self.\nATK ▲ 17.28% of the skill user's ATK for 10 sec."
+]
+},
+"1021": {
+"code": 1021,
+"name": "Moran",
+"el": 4,
+"cls": "Defender",
+"step": 1,
+"cd": 40.0,
+"atk": 159285,
+"gun": {
+"type": "AR",
+"dmg": 0.1471,
+"pellets": 1,
+"ammo": 60,
+"reload": 150,
+"rpm": 720,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 5000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nDEF ▲ 3.51% continuously for every 1% of HP lost.\n■ Activates after landing 5 normal attacks while weapon is changed. Affects the target.\nDeals 47.18% of final ATK as additional damage.\n■ Activates when Raptures appear. Affects self.\nFervor: Cooldown of Burst Skill ▼ 20 sec continuously.",
+"■ Activates when firing the final bullet. Affects the 3 enemy unit(s) with the highest final ATK.\nTaunts for 4 sec.\n■ Activates when HP falls below 20%. Affects self.\nEffect varies according to the number of uses. Perseverance: Only one effect is triggered at a time.\nOnce: Max HP ▲ 91% for 3 sec. Activates once per battle.\nTwice: Max HP ▲ 69.84% for 3 sec. Activates once per battle.\nThree Times: Max HP ▲ 51.09% for 3 sec. Activates once per battle.\n■ Activates when entering Full Burst while in the Fervor state. Affects all allies. \nCooldown of Burst Skill ▼ 7.48 sec.",
+"■ Affects self.\nChanges the weapon in use.\nDamage: 14.7% of final ATK \nDuration: 10 sec\nAdditional Effect:\nRestores HP equal to 36.14% of attack damage. Lasts for 10 sec.\nAttract: Taunts all enemies for 10 sec.\nUnlimited ammunition for 10 sec.\n■ Affects all allies.\nDamage Taken ▼ 35.14% for 10 sec.\nDEF ▲ 14.85% of the skill user's DEF for 10 sec.\nATK ▲ 42.57% of the skill user's ATK for 10 sec."
+],
+"treasure": 1
+},
+"5177": {
+"code": 5177,
+"name": "Laplace: Ultimate Hero",
+"el": 3,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "RL",
+"dmg": 0.025,
+"pellets": 1,
+"ammo": 120,
+"reload": 250,
+"rpm": 300,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": true,
+"stance": 0,
+"gauge": 30000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nATK ▲ 4.05% of the skill user's final max HP continuously.\n■ Activates when performing a Full Charge attack. Affects self.\nWarm Up: Charge Speed ▲ 10% continuously. Stacks up to 5 times.\n■ Activates when Warm Up is at max stacks. Removes stacks and affects self.\nChanges the weapon in use: Electric Power, Fully Full Charge\nDamage: 9.45% of final ATK\nMax Ammunition Capacity: 120 (max ammunition effects refresh when the weapon in use changes)\nDeactivation condition: When all rounds are fired\nAdditional Effect: Gains Pierce\n■ Activates when Electric Power, Fully Full Charge ends. Affects self.\nRemoves 100% of ammo.",
+"■ Activates after performing 12 normal attacks while in the Electric Power, Fully Full Charge state. Affects self.\nOver Energy ▲ 5% continuously, up to 100%.\n■ Activates when Over Energy reaches 100%. Resets Over Energy and affects self.\nAdvances to the next Over Energy stage. Effects vary for each stage of Over Energy. Each subsequent effect triggers all effects before it:\nStage 1: Max HP ▲ 2% continuously.\nStage 2: Max HP ▲ 3% continuously.\nStage 3: Max HP ▲ 7% continuously.\nStage 4: Max HP ▲ 10.5% continuously.\n■ Activates when entering Burst Stage 3. Affects self.\nAttack Damage ▲ 52.14% for 10 sec.",
+"■ Affects self.\nATK ▲ 63.36% for 10 sec.\n■ Affects all enemies.\nDeals 2953.84% of final ATK as Burst Skill damage.\n■ Activates when the skill user is at stage 1 or higher of Over Energy. Affects the enemy nearest to the crosshair.\nDeals 934.76% of final ATK x Over Energy stage as additional damage."
+]
+},
+"5126": {
+"code": 5126,
+"name": "Flora",
+"el": 4,
+"cls": "Supporter",
+"step": 2,
+"cd": 40.0,
+"atk": 199106,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates at the start of battle as long as this unit is alive. Affects self and both adjacent allies.\nPeace of Mind: Restores HP equal to 1% of the skill user's final max HP every second continuously.\nIncoming Healing ▲ 4% continuously. Stacks up to 5 times.\n■ Activates after performing 100 normal attacks. Affects all Electric Code allies.\nIncreases the stack count of stackable buffs by 1.\n■ Activates when entering Burst Stage 2. Affects all allies in the Peace of Mind state.\nMax HP ▲ 15.01% of the skill user's max HP (without restoring HP) for 2 sec.",
+"■ Activates when the HP of an adjacent ally drops to 90% or below while the ally is still alive. Affects all allies.\nCreates a shield with HP equal to 10.22% of the skill user's final max HP that lasts for 10 sec.\n■ Activates when either adjacent ally reaches max HP. Affects all allies.\nTrue Damage ▲ 30.97% for 10 sec.\n■ Activates when a shield is placed in front of this unit. Affects all allies in the Peace of Mind state.\nATK ▲ 45.12% of the skill user's ATK for 10 sec.",
+"■ Affects all allies.\nRestores HP equal to 10.45% of the skill user's final max HP.\nTrue Damage ▲ 42.39% for 10 sec.\nATK ▲ 85.86% of the skill user's ATK for 10 sec."
+],
+"treasure": 1
+},
+"5129": {
+"code": 5129,
+"name": "Rapi: Red Hood",
+"el": 1,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates at the start of battle and when Full Burst ends.\nEffect varies according to squad formation. Only one effect is applied.\nActivates if there are no standard Burst 1 allies. Affects self.\nCombat Assist: Changes to Burst Stage 1. This effect is continuous and cannot be removed.\nActivates if there are standard Burst 1 allies. Affects self.\nCancels Combat Assist.\n■ Activates when entering Full Burst while in the Combat Assist state. Affects all allies.\nCooldown of Burst Skill ▼ 7.48 sec.\nAttack Damage ▲ 8.02% for 10 sec.\n■ Activates when entering Full Burst while not in the Combat Assist state. Affects self.\nATK ▲ 95.04% for 10 sec.\nDamage to Interruption Parts ▲ 48% for 10 sec.",
+"■ Activates at the start of battle. Affects self.\nConverts damage to Elemental Advantage damage against Electric Code enemies. This effect is continuous and cannot be removed.\nProjectile Attachment Damage ▲ 150.72% continuously.\nProjectile Explosion Damage ▲ 100.6% continuously.\n■ Activates after performing 120 normal attacks. Affects self. \nAttachable Projectiles\nEffect: Launches attachable projectiles that attach to hit locations. When entering Full Burst, the projectiles explode.\nProjectile Attachment Damage: Deals 88.11% of final ATK as damage.\nProjectile Explosion Damage: Deals 88.11% of final ATK as damage.\nMax Ammunition Capacity: 1 round(s).",
+"When used in Burst Stage 1: Squad Support Action Style\n■ Affects self.\nCooldown of Burst Skill ▼ 20 sec.\nExplosion Radius ▲ 100.62% for 10 sec.\n■ Affects all allies.\nATK ▲ 18.01% of the skill user's ATK for 10 sec.\nWhen used in Burst Stage 3: High-Mobility Close-Range Combat Weapon\n■ Affects the enemy nearest to the crosshair.\nDeals 2808% of final ATK as additional damage.\n■ Affects self.\nExplosion Radius ▲ 100.62% for 10 sec.\nProjectile Attachment Damage ▲ 421.2% for 10 sec.\nSkill 2's requirement for triggering attachable projectiles ▼ 60 for 10 sec."
+]
+},
+"3004": {
+"code": 3004,
+"name": "Rumani",
+"el": 1,
+"cls": "Defender",
+"step": 1,
+"cd": 20.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.5638,
+"pellets": 1,
+"ammo": 6,
+"reload": 60,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 65000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates when performing a Full Charge attack. Affects self.\nMuscle Up: Max HP ▲ 3.04%. Stacks up to 5 times and lasts for 2 sec.\n■ Activates when landing a Full Charge attack during Full Burst. Affects the target.\nTaunts for 5 sec.",
+"■ Activates after landing 5 attacks on a target's parts. Affects all allies.\nDamage to Parts ▲ 10.05% for 5 sec.",
+"■ Affects self.\nMax HP ▲ 15.13% for 10 sec.\n■ Affects all allies.\nNormal Attack Damage Multiplier ▲ 10.05% for 10 sec.\n■ Activates when Muscle Up is at max stacks. Affects self.\nDamage Taken ▼ 20.06% for 10 sec."
+]
+},
+"5101": {
+"code": 5101,
+"name": "Red Hood",
+"el": 5,
+"cls": "Attacker",
+"step": 0,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when performing a normal attack. Affects self.\nCharge Speed ▲ 3.81%. Stacks up to 10 times and lasts for 5 sec.\n■ Activates at the start of battle. Affects self.\nConverts Charge Speed over 100% into Charge Damage. Charge Damage ▲ 240% of the excess speed. This effect is continuous.",
+"■ Activates at the start of battle. Affects self.\nGains Pierce. This effect is continuous.\n■ Activates when Beast Cage takes effect. Affects all allies.\nDEF ▲ 50.68% of the skill user's DEF for 10 sec.\n■ Activates when The Last Howl takes effect. Affects self.\nRestores HP equal to 23.04% of attack damage. Lasts for 10 sec.\n■ Activates when Red Wolf activates. Affects self.\nATK ▲ 71.42% for 10 sec.",
+"When used in Burst Stage 1: Beast Cage\n■ Affects all allies.\nATK ▲ 77.55% of the skill user's ATK for 10 sec.\n■ Affects self.\nCooldown of Burst Skill ▼ 40 sec. Activates once per battle.\nWhen used in Burst Stage 2: The Last Howl\n■ Affects self.\nAttract: Taunts all enemies for 10 sec.\nIncoming Healing ▲ 74.88% for 10 sec.\nCooldown of Burst Skill ▼ 40 sec. Activates once per battle.\nWhen used in Burst Stage 3: Red Wolf\n■ Affects self.\nChanges the weapon in use.\nDamage: 51.46% of final ATK \nFull Charge Damage: 250% of damage\nDuration: 10 sec\nAdditional Effects:\nExpands Pierce range by 100% for 10 sec.\nCharge Speed ▲ 100.8% for 10 sec."
+]
+},
+"3005": {
+"code": 3005,
+"name": "Anis",
+"el": 5,
+"cls": "Defender",
+"step": 2,
+"cd": 20.0,
+"atk": 143359,
+"gun": {
+"type": "RL",
+"dmg": 0.6502,
+"pellets": 1,
+"ammo": 6,
+"reload": 67,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 71000
+},
+"hp": 5037402,
+"skills": [
+"■ Activates when attacked 40 time(s). Affects self.\nDEF ▲ 120% for 10 sec.",
+"■ Affects self and the 2 allies with the highest final ATK (other than the skill user). \nDEF ▲ 80% for 5 sec. \nEqually shares damage taken for 10 sec.",
+"■ Affects enemies within attack range.\nDeals 156.73% of final ATK as damage.\nDEF ▼ 32% for 5 sec."
+]
+},
+"5148": {
+"code": 5148,
+"name": "Vesti: Tactical Upgrade",
+"el": 1,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "RL",
+"dmg": 0.2244,
+"pellets": 1,
+"ammo": 8,
+"reload": 200,
+"rpm": 180,
+"ramp": 0,
+"charge": 200,
+"full": 2.0,
+"hold": true,
+"stance": 0,
+"gauge": 13000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when performing a Full Charge attack while not in the Missile Guide state. Affects self.\nMissile Guide: Charge Speed ▲ 100% for 3 round(s).\nCharge Damage ▲ 58.5% for 3 round(s).\n■ Activates upon reloading to max ammunition. Affects self.\nCancels Missile Guide.",
+"■ Activates when landing a Full Charge attack. Affects the target.\nDeals 266.6% of final ATK as true damage. \n■ Activates when landing a Full Charge attack while in the Battle Formation state. Affects self.\nATK ▲ 20% for 3 sec. \n■ Activates when landing a Full Charge attack on a target in the Explosive Round state. Affects self.\nProjectile Explosion Damage ▲ 20% for 3 sec.",
+"■ Affects self.\nExplosion Radius ▲ 100% for 10 sec.\nTrue Damage ▲ 60% for 10 sec.\n■ Affects all enemies (including parts).\nDeals 492.3% of final ATK as Burst Skill true damage."
+]
+},
+"5185": {
+"code": 5185,
+"name": "Marian: Queen",
+"el": 1,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nInto the Fray: Sharpened Resolve\nFunction: Launches Dark Matter spears at random enemies.\nEffect 1: Affects random enemies. Dark Matter Spear: Deals 125.51% of final ATK as damage. Attacks sequentially 7 times.\nEffect 2: Activates when landing a hit with a Dark Matter spear. Affects the target. Open Wounds: Damage Taken ▲ 5.05%. This effect is continuous and cannot be removed.\nRecurring interval: 4 sec\n■ Activates when using Burst Skill. Affects all enemies.\nOpen Wounds: Damage Taken ▲ 5.05%. This effect is continuous and cannot be removed.",
+"■ Activates when using Burst Skill. Affects self.\nInto the Fray: Penetrant Wish\nFunction: Deals core damage to all enemies in the Open Wounds state.\nEffect 1: Activates after performing 2 normal attacks. Affects all enemies in the Open Wounds state. Deals 14.06% of final ATK as core strike damage.\nEffect 2: Affects self. Recurring interval of Into the Fray: Sharpened Resolve ▼ 2 sec.\nDuration: 10 sec\n■ Activates when entering Full Burst while not in the Into the Fray: Penetrant Wish state. Affects self.\nSequential Attack Damage ▲ 85.17% for 10 sec.\n■ Activates when entering Full Burst while in the Into the Fray: Penetrant Wish state. Affects self.\nCore Damage ▲ 24.64% for 10 sec.",
+"■ Affects self.\nReloads 100% of ammo.\nMachine Gun Ramp-Up Speed ▲ 100% for 10 sec.\nATK ▲ 78.4% for 10 sec.\nAttack Damage ▲ 78.14% for 10 sec.\n■ Affects all enemies.\nDeals 1346.4% of final ATK as Burst Skill damage."
+]
+},
+"1020": {
+"code": 1020,
+"name": "Jackal",
+"el": 5,
+"cls": "Defender",
+"step": 1,
+"cd": 20.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.6502,
+"pellets": 1,
+"ammo": 6,
+"reload": 67,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 71000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates when attacked 10 time(s). Affects 1 enemy unit(s) with the highest final max HP.\nDamage Taken ▲ 9.09% for 10 sec.\nATK ▼ 9.09% for 10 sec.",
+"■ Activates at the start of battle. Affects self and 2 ally unit(s) with the highest final ATK.\nEqually shares damage taken  for 120 sec.\nDEF ▲ 8.27% for 120 sec.",
+"■ Affects all allies.\nBurst Skill damage of skills with \"Affects 1 enemy unit(s)\" in the description ▲ 38.91% for 15 sec.\nDEF ▲ 14.69% for 10 sec."
+]
+},
+"5051": {
+"code": 5051,
+"name": "Soda",
+"el": 1,
+"cls": "Supporter",
+"step": 1,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates after performing 180 normal attacks. Affects self.\nMaid Spirit: Max HP ▲ 13%. Stacks up to 5 times and lasts for 10 sec.",
+"■ Affects all allies.\nRestores HP equal to 3.23% of the skill user's final max HP.\n■ Activates when Maid Spirit is at max stacks. Affects all allies.\nRestores HP equal to 12.71% of the skill user's final max HP.",
+"■ Affects 2 random enemy unit(s).\nDeals 321.28% of final ATK as damage.\nStuns for 1 sec.\n■ Affects all Fire Code allies.\nIncreases the stack count of stackable buffs by 1."
+]
+},
+"5008": {
+"code": 5008,
+"name": "Blanc",
+"el": 3,
+"cls": "Defender",
+"step": 2,
+"cd": 60.0,
+"atk": 159285,
+"gun": {
+"type": "AR",
+"dmg": 0.1365,
+"pellets": 1,
+"ammo": 60,
+"reload": 100,
+"rpm": 720,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 4000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates after 120 normal attacks.\nCreates a shared shield with HP equal to 11.8% of the skill user's final max HP that protects all allies from damage. Lasts for 5 sec.",
+"■ Activates when Full Burst ends. Affects all allies.\nRestores HP equal to 3.68% of the skill user's final max HP every second for 5 sec.\n■ Activates when Full Burst ends if an ally from the same squad is present. Affects self.\nCooldown of Burst Skill ▼ 40.76 sec.",
+"■ Affects all allies.\nRestores HP equal to 3.84% of the skill user's final max HP every second for 8 sec.\n■ Affects the 1 ally unit(s) with the lowest remaining HP (except the skill user).\nGains Indomitability for 10 sec.\nMax HP ▲ 31.68% for 10 sec.\n■ Affects all enemies.\nDamage Taken ▲ 39.26% for 10 sec."
+]
+},
+"5045": {
+"code": 5045,
+"name": "Rosanna",
+"el": 4,
+"cls": "Attacker",
+"step": 1,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "MG",
+"dmg": 0.051,
+"pellets": 1,
+"ammo": 300,
+"reload": 167,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates after landing 120 normal attacks. Affects self.\nConcealment: Prevents being targeted by single-target attacks for 10 sec. This effect is removed upon taking a direct hit.\nCritical Rate ▲ 19.34% for 3 sec.\n■ Activates after performing 10 normal attacks. Affects the 2 enemy unit(s) with the highest final ATK.\nRemoves 5 buff(s). Activates once per battle.\n■ Activates when the stage target appears. Affects self.\nElemental Advantage Attack Damage ▲ 20% continuously.",
+"■ Activates at the start of battle. Affects self.\nConcealment: Prevents being targeted by single-target attacks for 5 sec. This effect is removed upon taking a direct hit.\n■ Activates when a Nikke is incapacitated. Affects self.\nFrenzy: ATK ▲ 22.61%. Stacks up to 10 times and lasts for 30 sec.\nFills Burst Gauge by 36.54%.\n■ Activates when a Nikke is incapacitated. Prioritizes Attacker-type enemies. Affects 1 unit(s).\nDeals 400% of final ATK as damage.\n■ Activates after landing 500 normal attacks on the stage target. Affects self.\nFrenzy: ATK ▲ 22.61%. Stacks up to 10 times and lasts for 30 sec.",
+"■ Prioritizes Attacker-type enemies. Affects 2 enemy unit(s).\nAssalto: Deals 1310.4% of final ATK as damage.\n■ Activates when the skill user is in the Concealment state. Affects the target(s) hit by Assalto.\nDeals 561.6% of final ATK as additional damage.\n■ Activates if the target that was hit by Assalto is a Water Code stage target. Affects the target.\nDamage Taken ▲ 29% for 30 sec."
+],
+"treasure": 1
+},
+"5021": {
+"code": 5021,
+"name": "Centi",
+"el": 5,
+"cls": "Defender",
+"step": 2,
+"cd": 20.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 50,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 69000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates when landing a Full Charge attack. Affects self.\nCooldown of Skill 2 ▼ 9.16%.\n■ Activates when Skill 2 activates. Affects all Iron Code allies.\nElemental Advantage Attack Damage ▲ 5.69%. Stacks up to 10 times and lasts for 10 sec.\n■ Activates at the start of battle. Affects all allies.\nStockpile: Stores excess incoming healing, up to 7% of the skill user's max HP. Lasts for 5 sec.\nRestores HP equal to 7% of the skill user's final max HP.\n■ Activates when an ally's HP (including this unit's) drops to 100% or below while this unit is in the Stockpile state. Affects all allies.\nRestores HP equal to 7% of the skill user's final max HP.",
+"■ Affects self.\nCreates a shared shield with HP equal to 7% of the skill user's final max HP that protects all allies from damage. Lasts for 5 sec. \n■ Affects all allies.\nATK ▲ 4.6% of the skill user's ATK. Stacks up to 10 times and lasts for 8 sec.",
+"■ Affects the 5 enemy unit(s) with the lowest remaining HP.\nDeals 145.46% of final ATK as damage.\nDEF ▼ 14.54% for 10 sec.\n■ Affects all allies.\nRestores HP equal to 30.2% of the skill user's final max HP."
+],
+"treasure": 1
+},
+"5161": {
+"code": 5161,
+"name": "Snow White: Heavy Arms",
+"el": 2,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 120,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates every 0.2 sec while charging. Affects the enemy unit nearest to the crosshair that is not the in Lock-On state.\nLock-On\nFunction: Designates the enemy as a target of Seven Dwarves.\nMax Lock-On Targets: 5\nDeactivation condition: Performing a normal attack or taking cover.\n■ Activates every 0.2 sec while charging. Affects self.\nAuto Fire Ready\nFunction: Loads Seven Dwarves with ammo.\nEffect: DEF ▲ 42.24% continuously.\nMax ammo loaded by Auto Fire Ready: 5\nDeactivation condition: Performing a normal attack.\n■ Activates every 0.2 sec while charging. Affects all enemies in the Lock-On state.\nDamage Taken ▲ 4.2% for 4 sec.\n■ Activates when performing a Full Charge attack.\nAuto Fire\nFunction: Attacks Lock-On targets with Seven Dwarves.\nEffect 1: Deals 41.9% of final ATK as damage. Affects all enemies.\nEffect 2: Deals 105.59% of final ATK as damage. Affects Lock-On targets. Attacks sequentially based on the amount of ammo loaded by Auto Fire Ready.\n■ Activates when performing a Full Charge attack while in the Seven Dwarves Fully Active state. Affects self.\nNumber of uses of Seven Dwarves Fully Active ▼ 1.\n■ Activates when performing a normal attack while not in Full Burst. Affects self.\nRemoves Seven Dwarves Fully Active.",
+"■ Activates at the start of battle. Affects self.\nFixes charge time at 1.2 sec continuously.\n■ Activates during Full Charge. Affects self.\nGains Pierce for 5 sec.\nATK ▲ 46.84% for 5 sec.\nDamage to Parts ▲ 62.64% for 5 sec.\n■ Activates when entering Burst Stage 3. Affects self.\nATK ▲ 73.92% for 10 sec.\n■ Activates when at Full Charge only while in the Seven Dwarves Fully Active state. Affects self.\nCharge Damage ▲ 528% for 1 round(s).\nSequential Attack Damage ▲ 158.4% for 1 round(s).",
+"■ Affects self.\nAttack Damage ▲ 84.48% for 10 sec.\nSeven Dwarves Fully Active\nFunction: Increases max number of Lock-On targets and max ammo loaded by Auto Fire Ready, but also increases Charge Time.\nNumber of uses: 2\nEffect 1: Fixes charge time at 3.2 sec continuously.\nEffect 2: Max Lock-On targets ▲ 10 continuously.\nEffect 3: Max ammo loaded by Auto Fire Ready ▲ 10 continuously.\nDeactivation condition: When the number of uses reaches 0.\n■ Affects all destructible projectiles.\nDeals 41.9% of final ATK as damage."
+]
+},
+"5122": {
+"code": 5122,
+"name": "Phantom",
+"el": 2,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "AR",
+"dmg": 0.1578,
+"pellets": 1,
+"ammo": 60,
+"reload": 200,
+"rpm": 720,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 5000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when landing a normal attack on a Rapture that is not in the Calling Card state. Affects the target.\nCalling Card: DEF ▼ 32.19% for 5 sec.\n■ Activates when landing a normal attack on a Rapture that is not in the Calling Card state. Affects self.\nThief's Dagger: Hit Rate ▲ 25.75%. Stacks up to 3 times and lasts for 5 sec.\n■ Activates after landing 30 normal attacks on the stage target. Affects self.\nThief's Dagger: Hit Rate ▲ 25.75%. Stacks up to 3 times and lasts for 5 sec. \n■ Activates when landing a normal attack on a target that is in the Calling Card state. Affects self.\nAttack Damage ▲ 75.17% for 1 round(s).",
+"■ Activates when Thief's Dagger is at max stacks. Affects targets in the Calling Card state.\nDeals 84.33% of final ATK as additional damage. Removes Calling Card.\n■ Activates when Thief's Dagger is at max stacks. Affects self.\nDistributed Damage ▲ 12.86% continuously. Stacks up to 3 times. Stacks are removed when using Burst Skill.\n■ Activates when Thief's Dagger is at max stacks. Removes stacks and affects all enemies.\nDeals 250% of final ATK as distributed damage.\n■ Activates after performing 10 normal attacks. Affects self.\nATK ▲ 85.12% for 5 sec.\nDistributed Damage ▲ 31.92% for 10 sec.",
+"■ Affects all enemies.\nDeals 1457.28% of final ATK as distributed damage. \n■ Affects the enemy if the enemy is a Fire Code stage target.\nDamage Taken ▲ 18% for 30 sec.\n■ Affects self.\nMax Ammunition Capacity ▲ 50% for 10 sec."
+],
+"treasure": 1
+},
+"5011": {
+"code": 5011,
+"name": "Liter",
+"el": 5,
+"cls": "Supporter",
+"step": 1,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "SMG",
+"dmg": 0.0873,
+"pellets": 1,
+"ammo": 120,
+"reload": 150,
+"rpm": 1440,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 2000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates when entering Full Burst. Affects all allies.\nEffects vary according to the number of times entered. Each subsequent effect triggers all effects before it:\nOnce: Cooldown of Burst Skill ▼ 2.34 sec.\nTwice: Cooldown of Burst Skill ▼ 2.7 sec.\nThree times: Cooldown of Burst Skill ▼ 3.17 sec.\n■ Activates when using Burst Skill. Affects all allies.\nEffects vary according to the number of times used. Each subsequent effect triggers all effects before it:\nOnce: Max Ammunition Capacity ▲ 45.17% for 5 sec.\nTwice: Critical Damage ▲ 12.46% for 5 sec.\nThree times: ATK ▲ 14.42% for 5 sec.",
+"■ Affects the 2 ally unit(s) with the lowest remaining cover HP.\nRestores 52.5% of cover HP.",
+"■ Affects all allies.\nATK ▲ 66% for 5 sec."
+]
+},
+"5066": {
+"code": 5066,
+"name": "Helm",
+"el": 2,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when the last bullet hits the target. Affects all allies.\nNormal Attack Critical Rate ▲ 14.64% for 5 sec.\n■ Activates when performing a Full Charge attack. Affects all allies.\nRestores HP equal to 0.59% of the skill user's final max HP.\nFills Burst Gauge by 14.31%.",
+"■ Affects all allies.\nDamage to Interruption Parts ▲ 3.08% continuously.\n■ Activates when entering Full Burst. Affects all allies.\nAttack Damage ▲ 27.87% for 10 sec.\n■ Activates when landing a Full Charge attack. Affects the target.\nDeals 178.98% of final ATK as additional damage.",
+"■ Affects the enemy with the highest final ATK.\nDeals 8236.8% of final ATK as Burst Skill damage.\n■ Affects all allies.\nRestores HP equal to 54.45% of attack damage. Lasts for 10 sec.\n■ Affects self.\nCharge Damage Multiplier ▲ 158.4% for 10 round(s)."
+],
+"treasure": 1
+},
+"5109": {
+"code": 5109,
+"name": "Emilia",
+"el": 2,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 28000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when performing a Full Charge attack. Affects self.\nCharge Speed ▲ 13.01% for 1 round(s).\nCharge Damage ▲2.01% for every unit in the final Max Ammunition Capacity, lasts for 1 round(s).",
+"■ Activates when landing a Full Charge attack. Affects target(s).\nDeals Fixed Damage to the main body equal to 58.99% of the damage dealt by self.\n■ Activates when entering Full Burst. Affects self.\nMax Ammunition Capacity ▲ 3 round(s) for 10 sec.",
+"■ Affects self.\nExplosion Range ▲ 101.24% for 10 sec.\nFreezing Witch\nFunction: Decreases Charge Speed and increases Charge Damage for 1 shot(s).\nEffect 1: Charge Speed ▼ 300%.\nEffect 2: Charge Damage ▲ 1300.53%."
+]
+},
+"5155": {
+"code": 5155,
+"name": "Nayuta",
+"el": 3,
+"cls": "Supporter",
+"step": 2,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "SMG",
+"dmg": 0.0873,
+"pellets": 1,
+"ammo": 120,
+"reload": 150,
+"rpm": 1440,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 2000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nUnchanging Heart: Gain Indomitability for 9 sec. Activates 1 time(s) during battle.\n■ Activates when Memory Absorption takes effect. Affects all allies.\nDamage dealt when attacking core ▲ 25.15% for 5 sec.\nATK ▲ 30.16% of the skill user's ATK for 5 sec.\nEqually shares HP recovery for 5 sec.\n■ Activates when Memory Absorption takes effect. Affects self.\nRestores HP equal to 25% of the skill user's final max HP.\n■ Activates when performing a Full Charge attack while in the Memory Incineration state. Affects all enemies.\nDeals 150% of final ATK as damage.\n■ Affects the enemy if the enemy is the stage target.\nDeals 380.46% of final ATK as additional damage.",
+"■ Activates every 3 sec. Affects self.\nMemory Absorption: Hit Rate ▲ 1.4% continuously. Stacks up to 30 times. Immune to stack count increase or decrease effects. This effect cannot be removed.\n■ Activates when Memory Absorption takes effect. Affects self.\nEffects vary according to the stack count of Memory Absorption. Each subsequent effect triggers all effects before it:\nStage 1: If Memory Absorption is at 2 or more stacks,\nATK ▲ 15.2% continuously.\nStage 2: If Memory Absorption is at 10 or more stacks,\nAttack Damage ▲ 20.27% continuously.\nStage 3: If Memory Absorption is at 30 or more stacks,\ndamage dealt when attacking core ▲ 21.05% continuously.",
+"■ Affects all allies.\nAttack Damage ▲ 35.45% for 15 sec.\n■ Affects all enemies.\nDeals 645.33% of final ATK as Burst Skill damage.\n■ Affects self.\nMemory Incineration: Changes the weapon in use.\nCharge time: Fixed at 1.8 sec\nDamage: 275.18% of final ATK\nFull Charge Damage: 250% of damage\nDuration: 10 sec\nAdditional Effect:\nUnlimited ammunition for 10 sec."
+]
+},
+"5138": {
+"code": 5138,
+"name": "Mihara: Bonding Chain",
+"el": 1,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nCharges Restraint Chains by 10, up to 10.\n■ Activates when Full Burst ends if this unit has just used her Burst Skill. Affects self.\nCharges Restraint Chains by 10, up to 10.\n■ Affects random enemy units at a specific timing.\nDeals 50.06% of final ATK as damage. Attacks once for every Restraint Chain. Restraint Chain ▼ 1 for each attack.\n■ Affects the same enemy units.\nEnsnaring Chains: Deals 25.08% final ATK as sustained damage every second. Stacks up to 20 times. This effect is continuous and cannot be removed.",
+"■ Activates after landing 40 normal attacks during Full Burst on a target in the Ensnaring Chains state. Affects the target.\nEnsnaring Chains stacks ▲ 1.\n■ Activates when the skill user is incapacitated. Affects targets in the Ensnaring Chains state.\nEnsnaring Chains stacks ▲ 20.\n■ Activates when an enemy is neutralized while in the Ensnaring Chains state. Affects self.\nRestraint Chain ▲ 1, up to 10.\n■ Activates when entering Burst Stage 3. Affects self.\nSustained Damage ▲ 59.98% for 10 sec.",
+"■ Affects targets in the Ensnaring Chains state.\nDragging Chain: Deals 50.05% of final ATK as sustained damage every second. Mirrors the stack count of Ensnaring Chains on each target for 10 sec. This effect cannot be removed.\nCancels Ensnaring Chains after the effect is triggered."
+]
+},
+"3002": {
+"code": 3002,
+"name": "Neon",
+"el": 1,
+"cls": "Supporter",
+"step": 1,
+"cd": 20.0,
+"atk": 179199,
+"gun": {
+"type": "SG",
+"dmg": 2.245,
+"pellets": 10,
+"ammo": 9,
+"reload": 60,
+"rpm": 90,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 9000
+},
+"hp": 4579456,
+"skills": [
+"■  Activates when defeating an enemy. Affects the 2 ally unit(s) with the highest final ATK.\nCritical Rate ▲ 3.56% for 5 sec.",
+"■ Activates at the beginning of Full Burst. Affects all allies.  Critical Rate ▲ 45.93% for 2 shots.",
+"■ Affects the 1 enemy unit(s) with the highest final DEF.\nDeals 528.97% of final ATK as Burst Skill damage. \n■ Affects all allies with shotguns.\nMax Ammunition Capacity ▲ 3 round(s) for 10 sec."
+]
+},
+"5170": {
+"code": 5170,
+"name": "Neon: Vision Eye",
+"el": 4,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 300,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": true,
+"stance": 0,
+"gauge": 15000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when attacked while not in the Healthy Body state. Affects self.\nInvulnerable for 3 sec. Activates 5 time(s) per battle.\nGains debuff immunity to ∞ debuffs for 3 sec. Activates 5 time(s) per battle.\nHealthy Body: Incoming Healing ▲ 10.26% for 20 sec.\n■ Activates when landing a Full Charge attack. Affects the enemy if the enemy is the stage target.\nFirepower Explosion:\nEffect: Deals 437.98% of final ATK as additional damage.\nAdditional effect for Super Firepower: Deals 262.79% of final ATK as additional damage.",
+"■ Activates at the start of battle. Affects self.\nIncreases the Firepower Gauge's charge by 100.\n■ Activates when performing a normal attack while in the Firepower Charge state. Affects self.\nIncreases the Firepower Gauge's charge by 2.\n■ Activates when Firepower Charge ends. Affects self.\nIncreases the Firepower Gauge's charge by 45.\n■ Activates when Full Burst ends while Firepower Gauge is active. Affects self.\nBurst Gauge filling speed ▲ 5% x Firepower Gauge charge amount for 5 sec.\n■ Activates when entering Full Burst. Affects self.\nMaximum Firepower: \nEffect: ATK ▲ 80.04% for 10 sec.\nAdditional effect for Super Firepower: ATK ▲ 35.05% for 10 sec.",
+"■ Activates when the Firepower Gauge's charge is lower than 100. Affects self.\nFirepower Charge: Charges the Firepower Gauge for 10 sec. This effect cannot be removed.\nIncreases the Firepower Gauge's charge by 1.\n■ Activates when the Firepower Gauge's charge is at 100. Affects self.\nSuper Firepower: Attack Damage ▲ 45.03% for 10 sec.\nDecreases the Firepower Gauge's charge by 100.\n■ Affects self.\nExplosion Radius ▲ 200% for 10 sec.\nAttack Damage ▲ 110.21% for 10 sec."
+]
+},
+"5043": {
+"code": 5043,
+"name": "Noah",
+"el": 3,
+"cls": "Defender",
+"step": 2,
+"cd": 40.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.3202,
+"pellets": 1,
+"ammo": 6,
+"reload": 250,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 30000
+},
+"hp": 6570524,
+"skills": [
+"■ There is a 10% chance of activating when attacked. Affects all allies.\nDamage Taken ▼ 8% for 10 sec.",
+"■ Activates when landing a Full Charge attack. Affects the target.\nTaunts for 2 sec.\nATK ▼ 13.25% for 5 sec.",
+"■ Affects self.\nAttract: Taunt all enemies for 10 sec.\n■ Affects all allies.\nInvulnerable for 3 sec.\nDEF ▲ 133.48% for 10 sec."
+]
+},
+"5169": {
+"code": 5169,
+"name": "Anis: Star",
+"el": 4,
+"cls": "Defender",
+"step": 1,
+"cd": 20.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 120,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": true,
+"stance": 0,
+"gauge": 28000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates at the start of battle as long as the skill user is alive. Affects all allies.\nBurst Gauge filling speed ▲ 6% continuously.\n■ Activates at the start of battle and when Full Burst ends.\nEffects vary according to squad formation. Only one set of effects is applied.\nIf there are no other standard Burst 1 allies:\nEffect 1: Affects self. Cancels Everyone's Star.\nEffect 2: Affects self. My Own Star: ATK ▲ 40.01%. This effect is continuous and cannot be removed.\nEffect 3: Affects all allies. Cooldown of Burst Skill ▼ 7.48 sec.\nIf there are any other Burst 1 allies:\nEffect 1: Affects self. Cancels My Own Star.\nEffect 2: Affects self. Everyone's Star: Re-enters Burst and changes to Stage 1. This effect is continuous and cannot be removed.\n■ Activates when landing a Full Charge attack. Affects the target.\nDeals 120.13% of final ATK as additional damage.",
+"■ Activates when entering Full Burst while in the My Own Star state. Affects all allies.\nATK ▲ 35.01% of the skill user's ATK for 10 sec.\n■ Activates when performing a Full Charge attack while in the Everyone's Star state. Affects all allies.\nRestores 1.26% of the skill user's final max HP.\n■ Activates when entering Full Burst. Affects self and all allies with lower final DEF than self.\nProjectile Explosion Damage ▲ 92.03% for 10 sec.\n■ Activates when entering Full Burst. Affects all allies.\nAttack Damage ▲ 34% for 10 sec.",
+"■ Affects self.\nShooting Stars\nFunction: Generates stars around Anis that attack random targets automatically.\nDamage: 40.01% of final ATK\nAttack Interval: 0.25 sec\nDuration: 10 sec\nAdditional Effects:\nCharge time is fixed at 0.7 sec for 10 sec.\nExplosion Radius ▲ 100% for 10 sec.\nDEF ▲ 55.01% for 10 sec.\n■ Activates while in the My Own Star state. Affects self.\nAttack Damage ▲ 35.2% for 10 sec.\n■ Activates while in the Everyone's Star state. Affects all allies.\nMax HP ▲ 15.02% of the skill user's max HP for 10 sec."
+]
+},
+"5134": {
+"code": 5134,
+"name": "Trina",
+"el": 4,
+"cls": "Supporter",
+"step": 2,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "RL",
+"dmg": 0.6859,
+"pellets": 1,
+"ammo": 6,
+"reload": 83,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 72000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates when Full Burst ends. Affects all allies.\nRestores HP equal to 4.06% of the skill user's final max HP every second for 5 sec.\n■ Activates when performing a Full Charge attack if the HP of the 2 ally unit(s) with the lowest HP percentage is at 30% or less. Affects the target(s).\nRestores HP equal to 2.03% of the skill user's final max HP.\n■ Activates when performing a Full Charge attack if the HP of the 2 ally unit(s) with the lowest HP percentage is at 50% or less. Affects the target(s).\nRestores HP equal to 1.57% of the skill user's final max HP.",
+"■ Activates at the start of battle as long as the skill user is alive. Affects all Electric Code allies with assault rifles.\nMax HP ▲ 44.98% of the skill user's max HP (without restoring HP) continuously.\n■ Activates at the start of battle. Affects the 1 leftmost Electric Code ally unit(s) with assault rifles.\nInvulnerable for 2 sec.\n■ Activates when using Burst Skill. Affects the 1 leftmost Electric Code ally unit(s) with assault rifles.\nAttack Damage ▲ 94.15% for 10 sec.\nReload Speed ▲ 50.82% for 10 sec.",
+"■ Affects all allies.\nMax HP ▲ 20.14% of the skill user's max HP (without restoring HP) for 10 sec.\nAttack Damage ▲ 20.9% for 10 sec.\n■ Activates when enemy count aside from Nikkes is 1. Affects all allies.\n Spread Roots: Burst Skill damage of skills with \"Affects all enemies\" ▲ 435.6% for 5 sec.\n■ Activates when enemy count aside from Nikkes is more than 2. Affects all allies.\nChanges Spread Roots to Wilted Roots.\nWilted Roots: Burst Skill damage of skills with \"Affects all enemies\" ▲ 64.46% for 5 sec.\n■ Affects all Electric Code allies with assault rifles.\nHit Rate ▲ 45.3% for 10 sec.\nMax Ammunition Capacity ▲ 20 round(s) for 10 sec."
+]
+},
+"5111": {
+"code": 5111,
+"name": "Bay",
+"el": 1,
+"cls": "Defender",
+"step": 2,
+"cd": 40.0,
+"atk": 159285,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 28000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates when using Burst Skill as long as this unit is still alive. Affects all allies.\nProportionally shares damage taken. This effect is continuous.\nDEF ▲ 10.13% of the skill user's DEF continuously.\n■ Activates when performing a Full Charge attack. Affects all allies (except self).\nRestores HP equal to 4% of the skill user's final max HP.",
+"■ Activates when using Burst Skill as long as this unit is still alive. Affects this unit's cover. \nProportionally shares damage taken. This effect is continuous.\n■ Activates when Full Burst ends. Affects self.\nContinuously restores cover HP equal to 2.88% of the skill user's final max HP every second for 5 sec.\n■ Activates when entering Burst Stage 1 if this unit's cover has been destroyed. Affects self.\nRestores HP equal to 20% of the skill user's final max HP.",
+"■ Affects this unit if her cover has been destroyed.\nRebuilds cover with 20% HP. Activates once per battle.\n■ Affects self.\nMax HP of cover ▲ 18% of the skill user's max HP for 20 sec.\n■ Affects all allies.\nDamage Taken ▼ 8.87% for 10 sec."
+],
+"treasure": 1
+},
+"5041": {
+"code": 5041,
+"name": "Scarlet",
+"el": 4,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "AR",
+"dmg": 0.2708,
+"pellets": 1,
+"ammo": 20,
+"reload": 230,
+"rpm": 720,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 9000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates after landing 10 normal attacks. Affects self.\nATK ▲ 23.15%. Stacks up to 5 times and lasts for 5 sec.\nCurrent HP ▼ 4.01%.",
+"■ There is a 30% chance of activating when attacked.\nDeals 138.24% of final ATK as additional damage. \n■ Activates when HP falls below 60%. Affects self.\nCritical Damage ▲ 6.61% continuously.",
+"■ Affects self. Activates when HP falls below 50%.\nCritical Rate ▲ 19.57% for 10 sec. \n■ Affects all enemies.\nDeals 849.15% of final ATK as Burst Skill damage."
+]
+},
+"5156": {
+"code": 5156,
+"name": "Liberalio",
+"el": 3,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 200,
+"ramp": 0,
+"charge": 150,
+"full": 2.5,
+"hold": true,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when entering Full Burst. Affects self.\nATK ▲ 160% for 3 sec.\n■ Activates when landing a Full Charge attack on a target's core. Affects self.\nAttack Damage ▲ 20.83% for 60 sec.\n■ Activates when landing a Full Charge attack. Affects the target.\nDeals 40.5% of final ATK as additional damage. Activates 5 times.\n■ Activates when entering Full Burst. Affects the 1 Burst 3 ally unit(s) with the lowest final ATK.\nCharge Speed ▲ 12.74% of the skill user's Charge Speed for 10 sec.",
+"■ Activates when landing a Full Charge attack against the stage target. Affects self.\nRaging Current: Attack Damage ▲ 231% continuously.\nRemoves Gentle Current.\n■ Activates when landing a Full Charge attack against a Rapture that is not the stage target. Affects self.\nGentle Current: Fixes charge time at 1 sec continuously.\nRemoves Raging Current.\n■ Activates at the start of battle. Affects self.\nGains immunity to effects that increase charge speed. This effect is continuous and cannot be removed.\nGains immunity to effects that decrease charge speed. This effect is continuous and cannot be removed.",
+"■ Affects self.\nAttack Damage ▲ 50% for 10 sec.\n■ Affects all enemies.\nDeals 925% of final ATK as additional damage."
+]
+},
+"5065": {
+"code": 5065,
+"name": "Crown",
+"el": 5,
+"cls": "Defender",
+"step": 2,
+"cd": 20.0,
+"atk": 159285,
+"gun": {
+"type": "MG",
+"dmg": 0.0557,
+"pellets": 1,
+"ammo": 300,
+"reload": 250,
+"rpm": 60,
+"ramp": 100,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 1000
+},
+"hp": 6570524,
+"skills": [
+"■ Activates at the start of Full Burst. Affects all allies who just used their Burst Skills.\nATK ▲ 64.51% of the skill user's ATK for 15 sec.\nReload Speed ▲ 44.35% for 15 sec.\n■ Affects all allies who did not just use their Burst Skills.\nDEF ▲ 37.44% of the skill user's DEF for 15 sec.\nReload Speed ▲ 44.35% for 15 sec.",
+"■ Activates after performing 43 normal attacks. Affects self.\nRelax: Incoming Healing ▲ 4.06% continuously. Stacks up to 20 times.\n■ Activates when Relax is at max stacks. Removes stacks and affects self.\nInvulnerable for 5 sec.\nAttract: Taunts all enemies for 5 sec.\nRestores HP equal to 5.23% of the skill user's final max HP.\n■ Activates when recovery takes effect. Affects all allies.\nAttack Damage ▲ 20.99% for 7 sec.",
+"■ Affects all allies.\nAttack Damage ▲ 36.24% for 15 sec.\nCreates a shield with HP equal to 10.45% of the skill user's final max HP that lasts for 15 sec."
+]
+},
+"5186": {
+"code": 5186,
+"name": "Scarlet: Goddeath",
+"el": 1,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "AR",
+"dmg": 1.0757,
+"pellets": 1,
+"ammo": 9,
+"reload": 117,
+"rpm": 90,
+"ramp": 0,
+"charge": 0,
+"full": 1.0,
+"hold": false,
+"stance": 0,
+"gauge": 34000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates at the start of battle. Affects self.\nInto the Fray: Serene Mind\nFunction: Normal attacks become wide-range piercing attacks and deal additional damage to the enemy.\nEffect 1: Affects self. Gains Pierce. This effect is continuous and cannot be removed.\nEffect 2: Affects self. Normal Attack Critical Rate ▲ 35%. This effect is continuous and cannot be removed.\nEffect 3: Activates when performing a normal attack. Affects the enemy unit nearest to the crosshair. Iai: Deals 109% of final ATK as additional damage.\n■ Activates when entering Full Burst. Affects self.\nCritical Damage ▲ 60% for 10 sec.",
+"■ Activates after landing 2 critical hits with normal attacks while not in the Beyond the Fade: Full Bloom state. Affects self.\nReloads 1 round(s).\n■ Activates when using Burst Skill. Affects self.\nInto the Fray: At One With the Sword\nFunction: Enhances Iai damage and the offensive capabilities of normal attacks.\nEffect 1: Normal Attack Critical Rate ▲ 50% for 10 sec. This effect cannot be removed.\nEffect 2: Attack Damage ▲ 116% for 10 sec. This effect cannot be removed.\nEffect 3: Iai's additional damage is scaled by 100% for 10 sec. This effect cannot be removed.",
+"■ Affects self.\nBeyond the Fade: Full Bloom: Changes the weapon in use.\nFunction: Enhances Scarlet: Goddeath and increases the range of normal attacks.\nDamage: 115% of final ATK\nDuration: 10 sec\nAdditional Effects\nEffect 1: Normal Attack Range ▲ 100% for 10 sec. This effect cannot be removed.\nEffect 2: ATK ▲ 120% for 10 sec. This effect cannot be removed.\n■ Affects the 1 enemy unit(s) nearest to the crosshair.\nDeals 3000% of final ATK as additional damage."
+]
+},
+"5074": {
+"code": 5074,
+"name": "Noise",
+"el": 4,
+"cls": "Supporter",
+"step": 1,
+"cd": 40.0,
+"atk": 199106,
+"gun": {
+"type": "RL",
+"dmg": 0.613,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 28000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates when attacked 20 time(s). Affects all allies.\nDamage Taken ▼ 10.66% for 20 sec.",
+"■ Activates when landing a Full Charge attack. Affects the target.\nTaunts for 2 sec.\n■ Activates when performing a Full Charge attack. Affects self.\nMax HP ▲ 24.86% for 1.8 sec.",
+"■ Affects all allies.\n Restores HP equal to 2.47% of the skill user's final max HP every second for 10 sec.\nMax HP ▲ 49.5% for 10 sec."
+]
+},
+"5163": {
+"code": 5163,
+"name": "Velvet",
+"el": 3,
+"cls": "Supporter",
+"step": 2,
+"cd": 20.0,
+"atk": 199106,
+"gun": {
+"type": "SR",
+"dmg": 0.6904,
+"pellets": 1,
+"ammo": 6,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 100,
+"full": 2.5,
+"hold": false,
+"stance": 0,
+"gauge": 56000
+},
+"hp": 5973204,
+"skills": [
+"■ Activates at the start of battle and when entering Burst Stage 2.\nBullet Snatch\nFunction: Steals the enemy's ammo and keeps it in her ammo pouch.\nEffect 1: Affects all enemies. Removes 5% of ammo.\nEffect 2: Affects self. Fills the ammo pouch with 6000 round(s), up to a maximum of 6000. This effect is continuous and cannot be removed.\n■ Activates when performing a Full Charge attack while not in Full Burst. Affects self.\nFunction: Strengthens self by expending ammo from the ammo pouch.\nEffect 1: Expends ammo from the ammo pouch. Amount: 100 round(s).\nEffect 2: ATK ▲ 30.5% for 3 sec.\nEffect 3: Attack Damage ▲ 30.5% for 3 sec.",
+"■ Activates when performing a Full Charge attack during Full Burst.\nFunction: Strengthens allies by expending ammo from the ammo pouch.\nEffect 1: Affects self. Expends ammo from the ammo pouch. Amount: 300 round(s).\nEffect 2: Affects all allies. ATK ▲ 25.2% of the skill user's ATK for 3 sec continuously.\nEffect 3: Affects all allies. Charge Damage ▲ 100.8% for 3 sec.\n■ Activates after landing 50 normal attacks during Full Burst.\nFunction: Expends ammo from the ammo pouch to deal additional damage to the enemy.\nEffect 1: Affects self. Expends ammo from the ammo pouch. Amount: 300 round(s).\nEffect 2: Affects self. Attack Damage ▲ 15.03% for 5 sec.\nEffect 3: Affects the target. Deals 400.92% of final ATK as additional damage.",
+"■ Affects self.\nChanges the weapon in use.\nDamage: 7% of final ATK.\nDuration: 10 sec.\nAdditional Effect:\nAttack Damage ▲ 34.52% for 10 sec."
+]
+},
+"5105": {
+"code": 5105,
+"name": "Scarlet: Black Shadow",
+"el": 3,
+"cls": "Attacker",
+"step": 3,
+"cd": 40.0,
+"atk": 238927,
+"gun": {
+"type": "RL",
+"dmg": 0.5729,
+"pellets": 1,
+"ammo": 9,
+"reload": 200,
+"rpm": 60,
+"ramp": 0,
+"charge": 30,
+"full": 1.5,
+"hold": false,
+"stance": 23,
+"gauge": 25000
+},
+"hp": 5375884,
+"skills": [
+"■ Activates when performing a Full Charge attack.\nEffects vary according to the number of attacks. Only one effect is triggered at a time.\nThree times: Affects the 1 enemy unit(s) with the lowest final DEF.\nDeals 283.03% of final ATK as damage.\nSix times: Affects enemies within attack range.\nDeals 565% of final ATK as distributed damage.\nNine times: Affects all enemies.\nDeals 848.03% of final ATK as distributed damage.",
+"■ Activates when entering Full Burst. Affects self. \nMax Ammunition Capacity ▲ 60% for 10 sec.\nReloads 100% of ammo.",
+"■ Affects self.\nChanges Full Charge attack count required for Skill 1 to 1 time/2 times/3 times for 10 sec.\nATK ▲ 115.12% for 10 sec.\nCharge Damage ▲ 169.63% for 10 sec."
+]
+}
+}
