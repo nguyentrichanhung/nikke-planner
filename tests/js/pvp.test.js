@@ -3,7 +3,7 @@ const Pvp = require("../../server/static/pvp.js");
 const root = path.join(__dirname, "../.."), read = (f) => require(path.join(root, "server/data", f));
 const arena = JSON.parse(execFileSync(process.env.PYTHON || path.join(root, ".venv/bin/python"), ["-c", `
 import json; from server import arena
-r=lambda f: json.load(open("server/data/"+f)); print(json.dumps(arena.build(r("arena/characters.json"),r("arena/templates.json"),r("nikke_list.json"))))`], { cwd: root, maxBuffer: 1e8 }));
+r=lambda f: json.load(open("server/data/"+f)); print(json.dumps(arena.build(r("arena/characters.json"),r("arena/templates.json"),r("nikke_list.json"))))`], { cwd: root, maxBuffer: 1e8, env: { ...process.env, PYTHONUTF8: "1" } }));
 const extra = { skills: read("skills.json"), picks: read("arena/picks.json"), champion: read("arena/champion.json") };
 const codes = [...new Set(Object.values(arena.chars).map((c) => c.code))], code = (id) => arena.chars[id].code;
 const data = (power = () => 5e5, treasure = true, more = () => ({})) => ({ ...arena, ...extra, roster: codes.map((c) => ({ code: c, power: power(c), treasure, skills: [7, 7, 7], options: [], ...more(c) })) });

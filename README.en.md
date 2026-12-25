@@ -40,7 +40,7 @@ To read your union, open **Union raid** and click **Cập nhật union**. It tak
 
 **Just looking?** Start the program with `--demo` for a made-up account at <http://127.0.0.1:8730>.
 
-**From source** (Python 3.10+): `python -m venv .venv`, install `requirements.txt` into it, then run `python -m server`.
+**From source** (Python 3.12+): `python -m venv .venv`, install `requirements.txt` into it, then run `python -m server`.
 
 **Optional:** install [Tesseract](https://tesseract-ocr.github.io/tessdoc/Installation.html) with Korean so the app can read next season's boss names and Champion Arena tables from official pictures. Everything else works without it.
 

@@ -8,6 +8,9 @@ import threading
 import webbrowser
 from pathlib import Path
 
+if sys.version_info < (3, 12):  # charts.py dùng math.sumprod
+    sys.exit("NIKKE Planner cần Python 3.12 trở lên.")
+
 import uvicorn
 
 from . import __version__

@@ -108,7 +108,7 @@ Tạo file `.env` trong thư mục dữ liệu (mẫu: [`.env.example`](../.env.
 
 ## Chạy từ mã nguồn
 
-Cần Python 3.10 trở lên.
+Cần Python 3.12 trở lên.
 
 Windows (PowerShell):
 

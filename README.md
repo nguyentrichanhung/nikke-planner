@@ -65,6 +65,8 @@ Từng bước chi tiết, cách chạy từ mã nguồn, cập nhật, gỡ và
 
 ## Phát triển
 
+Cần Python 3.12 và Node 24 trở lên (Node chỉ để chạy kiểm thử).
+
 ```bash
 git clone https://github.com/nguyentrichanhung/nikke-planner && cd nikke-planner
 python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
